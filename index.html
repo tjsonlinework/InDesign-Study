@@ -1,0 +1,1618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InDesign Study Hub - InDesign for Textile</title>
+<meta name="description" content="Self-study hub for InDesign for Textile (B.Des Textile Design, Sem 5): plain-language lessons, flashcards, quizzes, interactive tools, video tutorials, Adobe resources and ESE exam prep.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="InDesign Study Hub">
+<meta property="og:title" content="InDesign Study Hub - InDesign for Textile">
+<meta property="og:description" content="Lessons, flashcards, quizzes, tools, videos and exam prep for InDesign in textile design. Revise at your own pace.">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#f4efe6; --card:#fffdf8; --card2:#f8f2e7; --card3:#efe6d6;
+  --ink:#1f1a2e; --mut:#665d70; --line:#e6dccb; --line2:#d9ccb6;
+  --indigo:#2f4b9a; --madder:#c2412d; --turmeric:#c98a12; --leaf:#3a8556; --rani:#c92f68; --teal:#1d7f86; --plum:#6a46a6; --rust:#b35a26;
+  --accent:var(--indigo);
+  --shadow:0 14px 40px rgba(60,40,20,.10);
+  --r:18px;
+  --display:"Fraunces",Georgia,serif; --body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  --weave:rgba(47,75,154,.035);
+}
+html[data-theme="dark"]{
+  --bg:#12131f; --card:#1a1c2c; --card2:#212437; --card3:#2a2d44;
+  --ink:#f3ede2; --mut:#b2acc0; --line:#2b2e46; --line2:#3a3e5c;
+  --indigo:#8ea6ff; --madder:#ff7a5f; --turmeric:#f2b84b; --leaf:#6fd08f; --rani:#ff6f9f; --teal:#4fd1c9; --plum:#b593ff; --rust:#f0915a;
+  --shadow:0 16px 44px rgba(0,0,0,.45);
+  --weave:rgba(243,237,226,.025);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);color:var(--ink);line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  background-color:var(--bg);
+  background-image:repeating-linear-gradient(0deg,var(--weave) 0 2px,transparent 2px 6px),repeating-linear-gradient(90deg,var(--weave) 0 2px,transparent 2px 6px);
+  transition:background-color .35s,color .35s}
+a{color:var(--accent)}
+.wrap{max-width:1140px;margin:0 auto;padding:18px 20px 90px}
+.selvedge{height:10px;background:repeating-linear-gradient(90deg,var(--indigo) 0 18px,var(--turmeric) 18px 24px,var(--madder) 24px 42px,var(--card2) 42px 46px,var(--leaf) 46px 58px,var(--card2) 58px 62px)}
+
+header.top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:8px 0}
+.brand{display:flex;align-items:center;gap:13px}
+.logo{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;color:#fff;font-family:var(--display);font-weight:800;font-size:1.25rem;box-shadow:var(--shadow);
+  background:linear-gradient(135deg,#2f4b9a,#6a46a6);position:relative;overflow:hidden}
+.logo:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,rgba(255,255,255,.12) 0 3px,transparent 3px 7px)}
+.logo span{position:relative;z-index:1}
+.brand h1{font-family:var(--display);font-size:1.25rem;margin:0;letter-spacing:-.01em}
+.brand p{margin:0;font-size:.8rem;color:var(--mut)}
+.brand .byline{font-size:.72rem;font-weight:700;color:var(--madder)}
+.toggle{border:1px solid var(--line2);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 15px;cursor:pointer;font:600 .84rem var(--body)}
+.toggle:hover{border-color:var(--accent)}
+
+.hero{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line2);border-radius:24px;padding:36px 32px 30px;box-shadow:var(--shadow);margin:14px 0 20px;display:grid;grid-template-columns:1fr 300px;gap:26px;align-items:center}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.hero .loom{display:none}}
+.hero .eyebrow{font-family:var(--mono);font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--madder);margin-bottom:10px}
+.hero h2{font-family:var(--display);font-weight:800;margin:0 0 12px;font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.04;letter-spacing:-.02em}
+.hero h2 em{font-style:italic;color:var(--indigo)}
+.hero p{margin:0 0 8px;color:var(--mut);max-width:64ch}
+.friendly{display:inline-flex;align-items:center;gap:8px;background:color-mix(in srgb,var(--leaf) 12%,transparent);border:1px solid color-mix(in srgb,var(--leaf) 45%,transparent);color:var(--leaf);padding:7px 14px;border-radius:999px;font-size:.8rem;font-weight:700;margin-top:12px}
+.statrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.stat{flex:1;min-width:110px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:11px 14px}
+.stat b{display:block;font-family:var(--display);font-size:1.6rem;color:var(--indigo);line-height:1.1}
+.stat span{font-size:.74rem;color:var(--mut)}
+.prog{margin-top:16px}
+.barbox{height:12px;border-radius:999px;background:var(--card3);overflow:hidden}
+.bar{height:100%;width:0;border-radius:999px;background:repeating-linear-gradient(90deg,var(--indigo) 0 12px,var(--plum) 12px 18px);transition:width .5s}
+.prog small{color:var(--mut);display:block;margin-top:6px}
+.loom svg{width:100%;height:auto;display:block}
+.loom .thread{animation:weft 3.6s ease-in-out infinite}
+@keyframes weft{0%,100%{transform:translateX(0)}50%{transform:translateX(-10px)}}
+
+nav.pills{display:flex;gap:7px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;margin:6px 0 20px;position:sticky;top:6px;z-index:20;padding:8px;background:color-mix(in srgb,var(--card) 86%,transparent);backdrop-filter:blur(10px);border:1px solid var(--line2);border-radius:16px}
+.pill{flex:none;border:1px solid var(--line2);background:var(--card);color:var(--mut);border-radius:999px;padding:8px 13px;cursor:pointer;font:700 .82rem var(--body);white-space:nowrap;display:flex;align-items:center;gap:7px;transition:.18s}
+.pill:hover{color:var(--ink);transform:translateY(-1px)}
+.pill .n{width:19px;height:19px;border-radius:50%;background:var(--card3);display:grid;place-items:center;font-size:.66rem;color:var(--ink)}
+.pill.on{color:#fff;border-color:transparent}
+.pill.on .n{background:rgba(255,255,255,.28);color:#fff}
+
+section.cat{display:none;animation:fade .4s ease}
+section.cat.show{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.sbanner{position:relative;overflow:hidden;border-radius:var(--r);padding:26px;margin-bottom:16px;box-shadow:var(--shadow);border:1px solid var(--line2);display:flex;align-items:center;gap:22px;background:var(--card)}
+.sbanner:before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:repeating-linear-gradient(180deg,var(--accent) 0 14px,transparent 14px 18px)}
+.sb-txt{flex:1;min-width:0;padding-left:8px}
+.sb-ill{flex:0 0 200px}
+.sb-ill svg{width:100%;height:auto;display:block}
+@media(max-width:640px){.sb-ill{display:none}}
+.tag{display:inline-block;font-family:var(--mono);font-size:.66rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:5px 11px;border-radius:999px;color:#fff;background:var(--accent);margin:0 6px 8px 0}
+.tag.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.sbanner h3{font-family:var(--display);margin:0 0 6px;font-size:1.7rem;letter-spacing:-.01em}
+.sbanner p{margin:0;color:var(--mut);max-width:64ch}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;margin-bottom:16px;box-shadow:var(--shadow)}
+.card.accentbar{border-left:4px solid var(--accent)}
+.card h4{margin:0 0 4px;font-family:var(--display);font-size:1.22rem;display:flex;align-items:center;gap:10px}
+.card h4 .ei{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:var(--card3);color:var(--accent);flex:none}
+.card h4 .ei svg{width:17px;height:17px}
+.card h4 small{font-family:var(--body);font-size:.8rem;color:var(--mut);font-weight:500}
+.lead{color:var(--mut);margin:.2rem 0 1rem}
+
+.sub{margin:22px 0 8px;font-size:1.04rem;font-weight:800;display:flex;align-items:center;gap:9px}
+.sub .dot{width:12px;height:12px;border-radius:2px;background:repeating-linear-gradient(45deg,var(--accent) 0 2px,transparent 2px 4px);border:1.5px solid var(--accent)}
+.learn p{margin:.5rem 0}
+.learn ul,.learn ol{margin:.4rem 0;padding-left:1.2rem}
+.learn li{margin:.34rem 0}
+.kw{color:var(--accent);font-weight:700}
+.path{font-family:var(--mono);font-size:.84em;background:var(--card2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;white-space:nowrap}
+.kbd{font-family:var(--mono);font-size:.82em;background:var(--card3);border:1px solid var(--line2);border-bottom-width:2px;border-radius:6px;padding:0 6px;white-space:nowrap}
+.def{background:var(--card2);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:11px 15px;margin:12px 0;font-size:.95rem}
+.def.warn{border-left-color:var(--madder)}
+.def.tex{border-left-color:var(--turmeric);background:color-mix(in srgb,var(--turmeric) 9%,var(--card2))}
+.def b{color:var(--ink)}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
+@media(max-width:620px){.cmp{grid-template-columns:1fr}}
+.cmp .box{border:1px solid var(--line2);border-radius:13px;padding:13px 15px;background:var(--card2)}
+.cmp .box h5{margin:0 0 6px;font-size:.95rem;color:var(--accent)}
+.cmp .box ul{margin:0;padding-left:1.05rem;font-size:.9rem}
+.tblw{overflow-x:auto;margin:10px 0}
+table.ref{width:100%;border-collapse:collapse;font-size:.88rem}
+table.ref th,table.ref td{border:1px solid var(--line2);padding:8px 10px;text-align:left;vertical-align:top}
+table.ref th{background:var(--card3);font-weight:800}
+table.ref td b{color:var(--accent)}
+table.ref td.y{color:var(--leaf);font-weight:800}
+table.ref td.n{color:var(--madder);font-weight:800}
+table.ref td.p{color:var(--turmeric);font-weight:800}
+
+/* exam focus */
+.exam{background:color-mix(in srgb,var(--turmeric) 8%,var(--card));border:1px solid color-mix(in srgb,var(--turmeric) 40%,transparent)}
+.exam h4{color:var(--turmeric)}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin:9px 0}
+.chip{font-size:.76rem;border:1px solid var(--line2);background:var(--card);padding:5px 11px;border-radius:999px;color:var(--mut);font-weight:600}
+
+/* notes */
+details{border:1px solid var(--line2);border-radius:13px;padding:4px 16px;margin:9px 0;background:var(--card2)}
+summary{cursor:pointer;font-weight:700;padding:10px 0}
+details[open] summary{color:var(--accent)}
+.ans{border-top:1px solid var(--line);padding:6px 0 12px;font-size:.94rem}
+.ans p{margin:.5rem 0}
+.ans ul,.ans ol{margin:.4rem 0;padding-left:1.2rem}
+.ans li{margin:.28rem 0}
+.marks{font-family:var(--mono);font-size:.7rem;color:var(--mut);font-weight:500;margin-left:6px}
+
+/* flashcards */
+.fctools{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:12px}
+.mini{border:1px solid var(--line2);background:var(--card2);color:var(--ink);border-radius:999px;padding:7px 13px;cursor:pointer;font:700 .8rem var(--body)}
+.mini:hover{border-color:var(--accent)}
+.mini.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.fcrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.flip{perspective:1100px;height:158px;cursor:pointer;position:relative}
+.flipin{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.flip.on .flipin{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;padding:15px;display:flex;align-items:center;justify-content:center;text-align:center;border:1px solid var(--line2)}
+.front{background:var(--card2);font-weight:800;font-size:1rem;background-image:repeating-linear-gradient(0deg,var(--weave) 0 2px,transparent 2px 6px),repeating-linear-gradient(90deg,var(--weave) 0 2px,transparent 2px 6px)}
+.back{background:var(--accent);color:#fff;transform:rotateY(180deg);font-size:.86rem;line-height:1.42}
+html[data-theme="dark"] .back{color:#12131f}
+.flip small{position:absolute;bottom:7px;right:11px;font-size:.6rem;color:var(--mut);z-index:2;pointer-events:none}
+.flip.on small{display:none}
+
+/* quiz */
+.q{margin:13px 0;border:1px solid var(--line2);border-radius:14px;padding:15px 17px;background:var(--card2)}
+.q .stem{font-weight:700;margin-bottom:10px}
+.opt{display:block;width:100%;text-align:left;border:1px solid var(--line2);background:var(--card);color:var(--ink);border-radius:11px;padding:10px 14px;margin:7px 0;cursor:pointer;font:500 .92rem var(--body);transition:.15s}
+.opt:hover{border-color:var(--accent);transform:translateX(3px)}
+.opt.correct{border-color:var(--leaf);background:color-mix(in srgb,var(--leaf) 14%,var(--card))}
+.opt.wrong{border-color:var(--madder);background:color-mix(in srgb,var(--madder) 12%,var(--card))}
+.opt.lock{cursor:default}
+.opt.lock:hover{transform:none}
+.fb{margin-top:9px;font-size:.88rem;padding:10px 13px;border-radius:11px;display:none}
+.fb.show{display:block}
+.fb.ok{background:color-mix(in srgb,var(--leaf) 13%,transparent);color:var(--leaf)}
+.fb.no{background:color-mix(in srgb,var(--madder) 12%,transparent);color:var(--madder)}
+.qscore{margin-top:12px;font-weight:800;color:var(--indigo);display:none;padding:11px 14px;background:var(--card3);border-radius:12px}
+
+/* widgets */
+.tool{background:var(--card2);border:1px solid var(--line2);border-radius:16px;padding:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:center}
+@media(max-width:760px){.tool{grid-template-columns:1fr}}
+.ctl{margin:10px 0}
+.ctl label{display:flex;justify-content:space-between;font-size:.85rem;color:var(--mut);font-weight:600}
+.ctl label b{color:var(--ink);font-family:var(--mono)}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.ctl select,.ctl input[type=number]{width:100%;padding:8px 10px;border-radius:9px;border:1px solid var(--line2);background:var(--card);color:var(--ink);font:600 .9rem var(--body)}
+.readout{font-family:var(--mono);font-size:.84rem;color:var(--mut);margin-top:8px}
+.big{font-family:var(--display);font-weight:800;font-size:2.3rem;line-height:1;color:var(--accent)}
+.verdict{display:inline-block;margin-top:8px;padding:6px 12px;border-radius:999px;font-weight:800;font-size:.82rem}
+.verdict.good{background:color-mix(in srgb,var(--leaf) 16%,transparent);color:var(--leaf)}
+.verdict.mid{background:color-mix(in srgb,var(--turmeric) 18%,transparent);color:var(--turmeric)}
+.verdict.bad{background:color-mix(in srgb,var(--madder) 15%,transparent);color:var(--madder)}
+.pickrow{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.pickcard{background:var(--card);border:1px solid var(--line2);border-radius:14px;padding:16px 18px}
+.pickcard h5{margin:0 0 4px;font-family:var(--display);font-size:1.2rem;color:var(--accent)}
+.pickcard dl{display:grid;grid-template-columns:130px 1fr;gap:6px 12px;margin:10px 0 0;font-size:.9rem}
+.pickcard dt{color:var(--mut);font-weight:700}
+.pickcard dd{margin:0}
+.stylepv{background:var(--card);border:1px solid var(--line2);border-radius:12px;padding:16px 18px}
+.stylepv .tagline{font-family:var(--mono);font-size:.66rem;color:var(--mut);letter-spacing:.06em;margin-top:8px;display:block}
+.stylepv .tagline i{font-style:normal;color:var(--madder);font-weight:700}
+
+/* videos */
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:14px}
+.vcard{text-decoration:none;color:var(--ink);border:1px solid var(--line2);border-radius:14px;overflow:hidden;background:var(--card2);transition:.2s;display:block}
+.vcard:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:var(--shadow)}
+.thumb{position:relative;aspect-ratio:16/9;background-size:cover;background-position:center;display:block}
+.thumb:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.4))}
+.play{position:absolute;inset:0;display:grid;place-items:center}
+.play span{width:48px;height:48px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:.2s}
+.vcard:hover .play span{transform:scale(1.1)}
+.play span:after{content:"";border-left:14px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.vmeta{padding:10px 13px}
+.vmeta b{display:block;font-size:.88rem;line-height:1.3}
+.vmeta span{font-size:.75rem;color:var(--mut)}
+.morelink{display:inline-block;margin-top:12px;font-weight:700;font-size:.86rem}
+
+/* links */
+.res{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:620px){.res{grid-template-columns:1fr}}
+.reslink{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line2);border-radius:13px;padding:12px 14px;text-decoration:none;color:var(--ink);background:var(--card2);transition:.18s}
+.reslink:hover{border-color:var(--accent);transform:translateY(-2px)}
+.reslink .ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:none;background:var(--card3);color:var(--accent)}
+.reslink .ic svg{width:17px;height:17px}
+.reslink b{display:block;font-size:.9rem}
+.reslink span{font-size:.78rem;color:var(--mut)}
+.badge{font-size:.6rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--madder);border:1px solid color-mix(in srgb,var(--madder) 45%,transparent);padding:1px 7px;border-radius:999px;margin-left:6px}
+
+/* exam tab */
+.paper{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
+@media(max-width:720px){.paper{grid-template-columns:1fr}}
+.sec{border:1px solid var(--line2);border-radius:14px;padding:16px;background:var(--card2);border-top:4px solid var(--c)}
+.sec h5{margin:0;font-family:var(--display);font-size:1.3rem;color:var(--c)}
+.sec .fm{font-family:var(--mono);font-size:.8rem;color:var(--mut);margin:4px 0 8px}
+.sec p{margin:0;font-size:.9rem}
+.verbs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.verbs span{font-size:.78rem;padding:4px 10px;border-radius:8px;background:var(--card3);font-weight:700}
+.steps{counter-reset:s;margin:10px 0}
+.step{position:relative;padding:11px 15px 11px 48px;border:1px solid var(--line2);border-radius:13px;margin:8px 0;background:var(--card2)}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:12px;top:11px;width:25px;height:25px;border-radius:7px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800}
+.mbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:10px;position:sticky;top:70px;z-index:4;background:var(--card);padding:8px 0}
+.timer{font-family:var(--mono);font-size:1.2rem;font-weight:700;color:var(--indigo);background:var(--card3);padding:6px 16px;border-radius:999px;border:1px solid var(--line2)}
+.timer.low{color:var(--madder);animation:tp 1s infinite}
+@keyframes tp{50%{opacity:.45}}
+.mprog{font-size:.85rem;color:var(--mut)}
+.mq{border:1px solid var(--line2);border-radius:14px;padding:14px 16px;margin:11px 0;background:var(--card2)}
+.mtopic{font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;margin-right:6px}
+.mopt.msel{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--card))}
+.btn-primary{margin-top:14px;border:none;background:var(--accent);color:#fff;font:800 .95rem var(--body);padding:12px 26px;border-radius:12px;cursor:pointer}
+.btn-primary:disabled{opacity:.5;cursor:default}
+.scorebig{font-family:var(--display);font-size:2.4rem;font-weight:800;color:var(--indigo);margin:8px 0}
+.scorebig span{font-size:1.05rem;color:var(--mut)}
+
+footer{text-align:center;color:var(--mut);font-size:.8rem;margin-top:30px;padding-top:18px;border-top:1px solid var(--line2)}
+.credit{display:inline-block;margin-bottom:10px;padding:8px 18px;border-radius:999px;border:1px solid var(--line2);background:var(--card);font-size:.88rem}
+.credit b{color:var(--madder)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="selvedge" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <div class="logo"><span>Id</span></div>
+      <div><h1>InDesign Study Hub</h1><p>InDesign for Textile - B.Des Textile Design, Semester 5</p><p class="byline">Designed and developed by Tajinder J Singh</p></div>
+    </div>
+    <button class="toggle" id="themeBtn" type="button">Dark mode</button>
+  </header>
+
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Self-study companion / CATDU5THM304</div>
+      <h2>Lay it out once. <em>Reuse it forever.</em></h2>
+      <p>Everything from the InDesign half of the course, in eight topic worlds: from your first document setup to a print-ready portfolio, a tech pack built from tables and an interactive lookbook online. Each world has a plain-language lesson, flashcards, a quiz, videos and Adobe links.</p>
+      <p>Every topic has a gold <b>Exam focus</b> box showing what the ESE paper asks. The last tabs hold the full exam plan and a timed mock test.</p>
+      <span class="friendly">Small steps count. Flip five cards a day.</span>
+      <div class="statrow">
+        <div class="stat"><b id="sC">0</b><span>Flashcards</span></div>
+        <div class="stat"><b id="sQ">0</b><span>Quiz questions</span></div>
+        <div class="stat"><b id="sV">0</b><span>Video tutorials</span></div>
+        <div class="stat"><b id="sL">0</b><span>Adobe and trusted links</span></div>
+      </div>
+      <div class="prog"><div class="barbox"><div class="bar" id="bar"></div></div><small id="progtxt">Your progress shows here as you flip cards, answer quizzes and open notes. It is saved in this browser.</small></div>
+    </div>
+    <div class="loom" aria-hidden="true">
+      <svg viewBox="0 0 300 260">
+        <rect x="10" y="10" width="280" height="240" rx="18" fill="var(--card2)" stroke="var(--line2)"/>
+        <g opacity=".9">
+          <rect x="40" y="40" width="160" height="200" rx="4" fill="var(--card)" stroke="var(--line2)"/>
+          <rect x="52" y="54" width="136" height="70" rx="3" fill="var(--indigo)" opacity=".85"/>
+          <g fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2">
+            <path d="M52 66h136M52 80h136M52 94h136M52 108h136"/><path d="M70 54v70M96 54v70M122 54v70M148 54v70M174 54v70"/>
+          </g>
+          <rect x="52" y="134" width="90" height="9" rx="2" fill="var(--ink)"/>
+          <rect x="52" y="150" width="136" height="5" rx="2" fill="var(--mut)" opacity=".5"/>
+          <rect x="52" y="160" width="136" height="5" rx="2" fill="var(--mut)" opacity=".5"/>
+          <rect x="52" y="170" width="100" height="5" rx="2" fill="var(--mut)" opacity=".5"/>
+          <rect x="52" y="186" width="40" height="40" rx="3" fill="var(--madder)"/>
+          <rect x="100" y="186" width="40" height="40" rx="3" fill="var(--turmeric)"/>
+          <rect x="148" y="186" width="40" height="40" rx="3" fill="var(--leaf)"/>
+        </g>
+        <g class="thread">
+          <rect x="214" y="40" width="58" height="34" rx="6" fill="var(--rani)"/><text x="243" y="61" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#fff">PDF/X</text>
+          <rect x="214" y="84" width="58" height="34" rx="6" fill="var(--teal)"/><text x="243" y="105" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#fff">EPUB</text>
+          <rect x="214" y="128" width="58" height="34" rx="6" fill="var(--plum)"/><text x="243" y="149" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#fff">ONLINE</text>
+        </g>
+        <path d="M200 130 C 210 130 205 57 214 57 M200 130 C 210 130 205 101 214 101 M200 130 C 210 130 205 145 214 145" fill="none" stroke="var(--line2)" stroke-width="2" stroke-dasharray="4 4"/>
+      </svg>
+    </div>
+  </div>
+
+  <nav class="pills" id="pills" aria-label="Topics"></nav>
+  <div id="content"></div>
+
+  <footer>
+    <div class="credit">Designed and developed by <b>Tajinder J Singh</b></div>
+    <div>InDesign for Textile - private study material for the class. Revise at your own pace.</div>
+    <div style="margin-top:6px;font-size:.74rem">Video thumbnails and links open YouTube, Adobe and other learning sites, and load when you are online. If a link moves, search its title on the same site.</div>
+  </footer>
+</div>
+<script>
+/* ================= DATA: TOPICS ================= */
+const DATA = [
+/* ---------- 1. WORKSPACE AND DOCUMENT SETUP ---------- */
+{
+ id:'setup', name:'Workspace & Setup', short:'Setup', accent:'var(--indigo)', tag:'Sessions 1 and 3', tag2:'Unit 1',
+ intro:'Where every good layout starts: the workspace, the New Document dialog, bleed and slug, saving the right file type, layers, preferences and CC Libraries. Get these right on day one and the rest of the semester gets easier.',
+ widget:'anatomy',
+ learn:`
+  <div class="sub"><span class="dot"></span>Layout software, not a photo or drawing app</div>
+  <p>Photoshop edits <span class="kw">pixels</span>, Illustrator draws <span class="kw">vectors</span>, and InDesign <span class="kw">assembles pages</span>. You bring text, photos and vector flats in, then arrange them across many pages with a consistent system. Portfolios, lookbooks, tech packs, catalogues and magazines all belong here.</p>
+  <div class="def"><b>Digital layout vs digital publishing:</b> layout is designing the pages; publishing is getting them to a reader as a print PDF, an interactive PDF, an EPUB or a web link. InDesign does both, from one file.</div>
+
+  <div class="sub"><span class="dot"></span>The workspace</div>
+  <ul>
+    <li><span class="kw">Tools panel</span> on the left, <span class="kw">Control panel</span> along the top, <span class="kw">Properties panel</span> and other panels on the right.</li>
+    <li>The <span class="kw">pasteboard</span> is the grey area around the page. Items there do not print, so it is a handy parking space.</li>
+    <li><span class="kw">Screen modes</span>: press <span class="kbd">W</span> to toggle Normal and Preview. Preview hides guides and frame edges so you see the page as it will print. <span class="kbd">Shift+W</span> is Presentation mode.</li>
+    <li>Save your panel layout as a <span class="kw">custom workspace</span>: <span class="path">Window &gt; Workspace &gt; New Workspace</span>.</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>The New Document dialog: decisions that matter</div>
+  <div class="tblw"><table class="ref">
+    <tr><th>Setting</th><th>What it does</th><th>Textile example</th></tr>
+    <tr><td><b>Intent</b></td><td>Print, Web or Mobile. Print uses mm and CMYK-friendly defaults; Web and Mobile use pixels and RGB.</td><td>Print for a portfolio that goes to a press</td></tr>
+    <tr><td><b>Page size and orientation</b></td><td>Trim size of the finished page.</td><td>A4 portrait, or 245 x 195 mm landscape for a photobook</td></tr>
+    <tr><td><b>Facing pages</b></td><td>On = left and right pages form spreads (books, lookbooks). Off = single pages (slides, posters).</td><td>On for a lookbook, off for a presentation deck</td></tr>
+    <tr><td><b>Columns and gutter</b></td><td>Column guides inside the margins, and the space between them.</td><td>2 or 3 columns, 5 mm gutter</td></tr>
+    <tr><td><b>Margins</b></td><td>Safe area. Keep text and key details inside it.</td><td>12 to 20 mm</td></tr>
+    <tr><td><b>Bleed</b></td><td>Artwork extended past the trim so no white edge appears after cutting.</td><td>3 mm on all sides</td></tr>
+    <tr><td><b>Slug</b></td><td>Area outside the bleed for notes to the printer (job name, date). Trimmed off.</td><td>10 mm at the bottom</td></tr>
+    <tr><td><b>Primary Text Frame</b></td><td>Adds a threaded text frame to the parent page, useful for long text.</td><td>Process journal or dissertation</td></tr>
+  </table></div>
+  <div class="def tex"><b>Textile tip:</b> a fabric print or repeat that runs off the page edge must be pulled out to the red bleed line. If it stops at the trim, a thin white sliver can appear after cutting.</div>
+
+  <div class="sub"><span class="dot"></span>Saving: which file type when</div>
+  <ul>
+    <li><span class="kw">.indd</span> - the working InDesign document.</li>
+    <li><span class="kw">.indt</span> - a template. Opening it creates an untitled copy, so the original stays clean. Ideal for a tech pack template.</li>
+    <li><span class="kw">.idml</span> - InDesign Markup Language. Opens in older versions of InDesign. Use it when lab machines run a different version.</li>
+    <li><span class="kw">.indb</span> - a Book file that groups several .indd chapters (Topic 7).</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Layers</div>
+  <p><span class="path">Window &gt; Layers</span> (<span class="kbd">F7</span>). Layers separate content so you can lock, hide or switch it. In a tech pack, put flats, callouts, colourways and the background on separate layers so you can show one colourway at a time.</p>
+
+  <div class="sub"><span class="dot"></span>Preferences for textile work (Session 3)</div>
+  <ul>
+    <li><span class="path">Edit &gt; Preferences &gt; Units &amp; Increments</span> (Mac: InDesign &gt; Settings): set rulers to <span class="kw">millimetres</span>, the unit of patterns and spec sheets.</li>
+    <li><span class="path">View &gt; Display Performance &gt; High Quality Display</span> so placed fabric images look sharp on screen. Fast display shows grey boxes and low-res previews.</li>
+    <li><span class="kw">Appearance of Black</span> (Preferences) controls whether rich black and 100K black look different on screen.</li>
+    <li><span class="kw">Keyboard shortcuts</span> can be customised: <span class="path">Edit &gt; Keyboard Shortcuts</span>.</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>CC Libraries and Adobe Stock</div>
+  <p><span class="path">Window &gt; CC Libraries</span> stores colours, text styles, graphics and images in your Creative Cloud account, so they are available in InDesign, Photoshop and Illustrator. Build a library for each collection: your palette, logo, motif files and fonts in one place. Adobe Stock images can be placed as watermarked previews and licensed later.</p>
+ `,
+ cards:[
+  ['Pasteboard','Grey area around the page; items there do not print.'],
+  ['Preview mode','Press W. Hides guides and frame edges to show the final page.'],
+  ['Intent','Print, Web or Mobile in New Document; sets units and colour defaults.'],
+  ['Facing pages','Left and right pages form spreads, as in a book or lookbook.'],
+  ['Trim size','The finished page size after cutting.'],
+  ['Bleed','Artwork extended past the trim (usually 3 mm) so no white edge shows.'],
+  ['Slug','Area beyond the bleed for printer notes; trimmed off.'],
+  ['Margins','The safe area; keep text and details inside it.'],
+  ['Gutter','Space between columns (or the inner fold in a spread).'],
+  ['.indt','InDesign template; opens as an untitled copy.'],
+  ['.idml','InDesign Markup Language; opens in older InDesign versions.'],
+  ['Layers','Separate content to lock, hide or switch (e.g. colourways).'],
+  ['Display Performance','High Quality Display shows placed images sharply on screen.'],
+  ['Units & Increments','Preference where you set rulers to millimetres.'],
+  ['CC Libraries','Cloud panel for shared colours, styles and graphics across Adobe apps.'],
+  ['Custom workspace','Saved panel arrangement: Window > Workspace > New Workspace.']
+ ],
+ quiz:[
+  {s:'Which InDesign setting extends artwork beyond the trim so no white edge appears after cutting?',o:['Slug','Bleed','Margin','Gutter'],a:1,e:'Bleed (usually 3 mm) is artwork pushed past the trim line.'},
+  {s:'A lookbook will be printed and bound like a book. Which option should be on?',o:['Primary Text Frame','Facing Pages','Preview mode','Overprint'],a:1,e:'Facing pages create left and right spreads, like an open book.'},
+  {s:'Which file format lets a classmate open your layout in an older version of InDesign?',o:['.indd','.indt','.idml','.indb'],a:2,e:'IDML (InDesign Markup Language) is the backward-compatible format.'},
+  {s:'Pressing W in InDesign:',o:['Opens the Swatches panel','Toggles Normal and Preview screen modes','Creates a new page','Wraps text'],a:1,e:'W switches between Normal (guides visible) and Preview (final look).'},
+  {s:'Items placed on the pasteboard will:',o:['Print in the slug','Not print','Print on every page','Become parent items'],a:1,e:'The pasteboard is outside the page; its contents do not print.'},
+  {s:'Where do you change ruler units to millimetres?',o:['Layout > Margins and Columns','Preferences > Units & Increments','File > Document Setup','Type > Text Variables'],a:1,e:'Units & Increments sets ruler and measurement units.'},
+  {s:'Placed fabric images look blurry on screen but the file is fine. What should you check?',o:['Bleed','Display Performance','Slug','Facing pages'],a:1,e:'Switch View > Display Performance to High Quality Display.'},
+  {s:'You want one reusable tech pack starting file that never gets overwritten. Save it as:',o:['.indt','.pdf','.idml','.indb'],a:0,e:'A template (.indt) opens as an untitled copy each time.'},
+  {s:'In a tech pack, why put colourway swatches on their own layer?',o:['To make the file smaller','To hide or show one colourway at a time','To add bleed','To export EPUB'],a:1,e:'Layers let you toggle sets of content on and off.'},
+  {s:'Which panel shares colours and graphics between InDesign, Illustrator and Photoshop?',o:['Links','CC Libraries','Pages','Preflight'],a:1,e:'CC Libraries store assets in your Creative Cloud account.'},
+  {s:'The slug area is used for:',o:['Running headers','Printer notes outside the bleed','Page numbers','Alt text'],a:1,e:'Slug holds job information outside the bleed and is trimmed off.'}
+ ],
+ exam:{sec:'Section A (terms: bleed, slug, facing pages, IDML) and Section B (explain a document setup for a given brief).',
+  chips:['New Document settings','Bleed vs slug vs margin','.indd / .indt / .idml','Layers','Preferences for textile'],
+  tip:'When asked to set up a document, list every decision with a reason: "A4 portrait, facing pages on because it binds like a book, 3 mm bleed because images run off the edge, 15 mm margins to keep text safe."'},
+ notes:[
+  ['Explain the settings you would choose in the New Document dialog for a 24-page printed textile portfolio. Justify each choice.','10',`
+   <p><b>Intent: Print</b>, because the portfolio goes to a printer; units default to millimetres.</p>
+   <p><b>Page size:</b> A4 portrait (210 x 297 mm), or a landscape format if the work is mostly wide fabric images. <b>Number of pages:</b> 24, a multiple of 4 for saddle-stitch binding.</p>
+   <p><b>Facing pages: on</b>, so pages pair into spreads and inside and outside margins can differ for the binding.</p>
+   <p><b>Margins:</b> about 15 mm, with a slightly larger inside margin so nothing disappears into the fold. <b>Columns:</b> 2 or 3 with a 5 mm gutter, giving a flexible grid for images and captions.</p>
+   <p><b>Bleed: 3 mm</b> on all sides, because full-bleed fabric photographs must extend past the trim. <b>Slug:</b> 10 mm for job notes to the printer.</p>
+   <p><b>Primary Text Frame:</b> optional, useful only if there are long written sections.</p>
+   <p><b>Conclusion:</b> setting these correctly at the start avoids white edges after trimming, text lost in the binding and a grid that has to be rebuilt later.</p>`],
+  ['Differentiate between .indd, .indt, .idml and .indb files and state when each is used.','10',`
+   <ul>
+    <li><b>.indd</b> - the working document. Used every day while designing.</li>
+    <li><b>.indt</b> - a template. Opens as an untitled copy, protecting the original. Used for repeated documents such as a tech pack or a weekly report.</li>
+    <li><b>.idml</b> - InDesign Markup Language, an XML-based interchange file. Used to open a document in an older InDesign version or to repair a damaged file.</li>
+    <li><b>.indb</b> - a Book file that groups several .indd documents, keeps page numbering continuous and synchronises styles and swatches. Used for long multi-chapter portfolios or team work.</li>
+   </ul>
+   <p><b>Example:</b> a studio keeps a tech pack .indt, each designer saves a copy as .indd, sends .idml to a supplier on an older version, and the season catalogue is collected as an .indb.</p>`],
+  ['What is the role of layers and preferences in preparing InDesign for textile projects?','10',`
+   <p><b>Layers</b> separate content into stacked groups that can be shown, hidden, locked or excluded from printing. For textiles: a layer for garment flats, one for measurement callouts, one per colourway and one for background artwork. The designer can then output one colourway at a time and lock finished artwork.</p>
+   <p><b>Preferences</b> tune the software to the job: millimetre units to match spec sheets, keyboard increments for precise nudging, High Quality Display so prints and repeats can be judged on screen, Appearance of Black to show rich black accurately, and a saved custom workspace with the panels used most (Pages, Layers, Swatches, Paragraph Styles, Links).</p>
+   <p><b>Why it matters:</b> both reduce errors and repeated work across a long semester project.</p>`]
+ ],
+ videos:[
+  {id:'z5rh63-wSc4',t:'Set up common files: create perfect documents fast',by:'Design tutorial',len:'Setup'},
+  {id:'BuE8JpajmgY',t:'InDesign full course for beginners',by:'Learnit',len:'7h+'},
+  {id:'Nj6rh3yO998',t:'CC Libraries in InDesign',by:'InDesign course, class 41',len:'Libraries'},
+  {id:'aJU4mjzw5Jo',t:'How to use CC Libraries in Adobe InDesign',by:'InDesign tutorial',len:'Libraries'}
+ ],
+ yt:'indesign new document setup bleed slug',
+ links:[
+  ['Adobe: InDesign tutorials','Official beginner to advanced tutorial series','https://helpx.adobe.com/indesign/tutorials.html',1],
+  ['Adobe: InDesign User Guide','Searchable official reference for every feature','https://helpx.adobe.com/indesign/user-guide.html',0],
+  ['Adobe: Create documents','New Document options, bleed and slug','https://helpx.adobe.com/indesign/using/create-documents.html',0],
+  ['Adobe: Workspace basics','Tools, panels and custom workspaces','https://helpx.adobe.com/indesign/using/workspace-basics.html',0]
+ ]
+},
+
+/* ---------- 2. TEXT, TYPE AND STYLES ---------- */
+{
+ id:'text', name:'Text, Type & Styles', short:'Text', accent:'var(--madder)', tag:'Session 2', tag2:'Unit 1',
+ intro:'Text frames, threading, placing text from Word, Adobe Fonts and, above all, paragraph and character styles. Styles are the single biggest time-saver in InDesign: format once, apply everywhere, change once.',
+ widget:'styles',
+ learn:`
+  <div class="sub"><span class="dot"></span>Text frames and threading</div>
+  <ul>
+    <li>All text lives in a <span class="kw">text frame</span>. Draw one with the Type tool (<span class="kbd">T</span>).</li>
+    <li>A small <span class="kw">red plus</span> in the out port means <span class="kw">overset text</span>: there is more text than fits. Never leave overset text; Preflight flags it.</li>
+    <li><span class="kw">Threading</span> links frames so one story flows through them: click the out port, then click or drag the next frame.</li>
+    <li><span class="path">Object &gt; Text Frame Options</span> (<span class="kbd">Ctrl+B</span>) sets columns, inset spacing and vertical alignment inside a frame.</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Placing text from outside</div>
+  <ul>
+    <li><span class="path">File &gt; Place</span> (<span class="kbd">Ctrl+D</span>) brings in Word, RTF, TXT or Excel content. Tick <span class="kw">Show Import Options</span> to keep or remove Word formatting.</li>
+    <li>With a loaded text cursor, <span class="kbd">Shift</span>+click <span class="kw">autoflows</span>: InDesign adds pages and frames until all the text is placed.</li>
+    <li>To keep text linked to the original file, turn on <span class="path">Preferences &gt; File Handling &gt; Create Links When Placing Text and Spreadsheet Files</span>. Then edits in Word can be updated from the Links panel.</li>
+    <li><span class="path">Type &gt; Fill with Placeholder Text</span> fills a frame with dummy text for layout testing.</li>
+    <li><span class="kw">Story Editor</span> (<span class="kbd">Ctrl+Y</span>) shows the whole story as plain text for fast editing.</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Fonts and type</div>
+  <ul>
+    <li><span class="kw">Adobe Fonts</span> are activated through your Creative Cloud account and work in every Adobe app. Missing fonts show with pink highlight; fix them with <span class="path">Type &gt; Find/Replace Font</span>.</li>
+    <li>Core type terms: <span class="kw">leading</span> (line spacing), <span class="kw">tracking</span> (spacing across a range), <span class="kw">kerning</span> (space between two letters), <span class="kw">baseline</span>, <span class="kw">x-height</span>.</li>
+    <li>Limit a portfolio to two type families: one for headings, one for body and captions.</li>
+    <li><span class="path">Type &gt; Glyphs</span> shows every character in a font, including the degree sign and fractions used in spec sheets.</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Paragraph and character styles</div>
+  <div class="cmp">
+   <div class="box"><h5>Paragraph style (F11)</h5><ul><li>Applies to a whole paragraph</li><li>Holds font, size, leading, spacing, alignment, indents, bullets, colour</li><li>Examples: Heading 1, Body, Caption, Spec Text</li></ul></div>
+   <div class="box"><h5>Character style (Shift+F11)</h5><ul><li>Applies to selected words inside a paragraph</li><li>Holds only character settings: font style, colour, size</li><li>Examples: Pantone Code, Fabric Name, Bold Term</li></ul></div>
+  </div>
+  <ul>
+    <li><span class="kw">Based On</span>: a child style inherits from a parent style. Change the font of Body and every style based on it updates.</li>
+    <li><span class="kw">Next Style</span>: after Heading, the next paragraph automatically becomes Body.</li>
+    <li>A <span class="kw">plus sign (+)</span> beside a style name means a <span class="kw">local override</span>: formatting applied by hand on top of the style. Clear overrides to keep the document clean.</li>
+    <li><span class="kw">Nested styles</span> and <span class="kw">GREP styles</span> apply character styles automatically, for example making every Pantone code like 19-4052 TCX bold.</li>
+  </ul>
+  <div class="def"><b>Why examiners care:</b> a 24-page portfolio formatted by hand takes hours to change. With styles, one edit restyles every page. Saying "I would use paragraph styles so that formatting is consistent and can be updated globally" earns marks.</div>
+
+  <div class="sub"><span class="dot"></span>Find/Change and GREP</div>
+  <p><span class="path">Edit &gt; Find/Change</span> (<span class="kbd">Ctrl+F</span>) finds text or formatting and replaces it across the document. The <span class="kw">GREP</span> tab searches by pattern, for example every number followed by "cm" to change it to "mm" style text, or double spaces to single.</p>
+
+  <div class="sub"><span class="dot"></span>Generating text variations</div>
+  <p>Recent InDesign versions include generative text features (in beta at the time of writing) that suggest alternative wording for a selected paragraph. Treat suggestions as drafts: check facts, fabric names and measurements yourself.</p>
+ `,
+ cards:[
+  ['Text frame','Container for text; drawn with the Type tool (T).'],
+  ['Overset text','Red plus in the out port: more text than the frame can show.'],
+  ['Threading','Linking text frames so one story flows through them.'],
+  ['Autoflow','Shift+click with loaded text: adds pages until all text is placed.'],
+  ['Story Editor','Ctrl+Y: edit a story as plain text.'],
+  ['Leading','Vertical space between lines of text.'],
+  ['Tracking','Overall letter spacing across a word or line.'],
+  ['Kerning','Space between two specific letters.'],
+  ['Paragraph style','Saved formatting for whole paragraphs (F11).'],
+  ['Character style','Saved formatting for selected characters (Shift+F11).'],
+  ['Based On','Child style inherits from a parent style.'],
+  ['Next Style','Style applied automatically to the following paragraph.'],
+  ['Local override','Manual formatting on top of a style; shown as + in the panel.'],
+  ['GREP style','Automatically applies a character style to text matching a pattern.'],
+  ['Find/Change','Ctrl+F: replace text or formatting across the document.'],
+  ['Adobe Fonts','Fonts activated via Creative Cloud for all Adobe apps.'],
+  ['Glyphs panel','Shows every character in a font (degree sign, fractions).']
+ ],
+ quiz:[
+  {s:'A small red plus sign at the bottom right of a text frame means:',o:['The frame is threaded','There is overset text','The frame is locked','A style is missing'],a:1,e:'Overset text means more text than fits; thread or resize the frame.'},
+  {s:'Which shortcut places a Word document?',o:['Ctrl+P','Ctrl+D','Ctrl+Y','Ctrl+B'],a:1,e:'Ctrl+D (Cmd+D) is File > Place.'},
+  {s:'Holding Shift while clicking with a loaded text cursor:',o:['Creates a table','Autoflows the text, adding pages as needed','Converts text to outlines','Opens Story Editor'],a:1,e:'Shift+click autoflows text through new pages and frames.'},
+  {s:'You want every Pantone code in the text to be bold automatically. The best tool is:',o:['Manual formatting','A GREP style inside the paragraph style','A new layer','Text wrap'],a:1,e:'A GREP style applies a character style to any text matching a pattern.'},
+  {s:'A + sign next to a paragraph style name shows:',o:['The style is new','A local override has been applied','The style is based on another','The style is shared to CC Libraries'],a:1,e:'+ means manual formatting has been added on top of the style.'},
+  {s:'Which statement about character styles is correct?',o:['They apply to whole paragraphs','They hold only character settings and apply to selected text','They control columns','They replace paragraph styles'],a:1,e:'Character styles format selected characters inside a paragraph.'},
+  {s:'You change the font of the Body style. Caption, which is Based On Body, will:',o:['Stay the same','Also change','Be deleted','Become a character style'],a:1,e:'Child styles inherit unchanged attributes from their parent.'},
+  {s:'The vertical space between lines of type is called:',o:['Kerning','Tracking','Leading','Baseline shift'],a:2,e:'Leading is line spacing.'},
+  {s:'Story Editor is useful because it:',o:['Exports EPUB','Shows the story as plain text for quick editing','Adds bleed','Creates tables'],a:1,e:'Ctrl+Y opens Story Editor, including overset text.'},
+  {s:'Fonts in your document are highlighted pink. You should open:',o:['Type > Find/Replace Font','Window > Layers','File > Package','Object > Fitting'],a:0,e:'Pink highlight means missing fonts; Find/Replace Font fixes them.'},
+  {s:'Which feature makes Heading automatically switch to Body on the next paragraph?',o:['Based On','Next Style','Nested Style','Keep Options'],a:1,e:'Next Style sets the style of the following paragraph.'}
+ ],
+ exam:{sec:'Heavy in Section B (difference between paragraph and character styles, threading, placing text) and in Section C plans.',
+  chips:['Paragraph vs character styles','Based On and Next Style','Threading and overset','Place with import options','Find/Change and GREP'],
+  tip:'In any layout answer, name the styles you would build (Heading 1, Body, Caption, Spec Text, Pantone Code) and say "based on Body" to show you understand style hierarchy.'},
+ notes:[
+  ['Differentiate between paragraph styles and character styles with suitable examples from a textile portfolio.','10',`
+   <p><b>Paragraph styles</b> store both paragraph-level settings (alignment, indents, space before and after, bullets, keep options) and character settings for an entire paragraph. Examples: Heading 1 for project titles, Body for descriptions, Caption under fabric images, Spec Text for construction notes.</p>
+   <p><b>Character styles</b> store only character-level settings and apply to selected text within a paragraph. Examples: Pantone Code (bold, in the accent colour), Fabric Name (italic), Measurement (monospace).</p>
+   <p><b>Working together:</b> the paragraph style sets the base; character styles add exceptions on top. GREP and nested styles can apply character styles automatically.</p>
+   <p><b>Benefits:</b> consistency across all pages, speed, global updates (edit once, every instance changes), and clean export to EPUB where styles map to HTML tags.</p>`],
+  ['Explain text threading, overset text and autoflow in InDesign.','10',`
+   <p><b>Text frames</b> have an in port and an out port. <b>Threading</b> connects the out port of one frame to the in port of another, so a single story flows across columns and pages; editing early text reflows everything after it.</p>
+   <p><b>Overset text</b> occurs when a story is longer than its frames. A red plus appears in the out port and Preflight reports an error. Fix it by threading another frame, enlarging the frame or editing the text.</p>
+   <p><b>Autoflow:</b> when placing a long Word file, Shift+click with the loaded cursor; InDesign adds pages and frames (based on the primary text frame or margins) until all text is placed.</p>
+   <p><b>Textile use:</b> a 20-page process journal or dissertation chapter can be placed in one go and will reflow when images are inserted.</p>`],
+  ['How do Based On and style hierarchy save time when updating a long document?','10',`
+   <p>Styles can be built as a <b>family tree</b>. A base style such as Body holds the font, size and leading. Caption, Spec Text and Body First are <b>Based On</b> Body and only store their differences (smaller size, no indent).</p>
+   <p>When the client asks for a new typeface, changing Body updates every child style instantly. Without a hierarchy, each style must be edited separately.</p>
+   <p>Combined with <b>Next Style</b> (Heading then Body) and clearing <b>local overrides</b>, the document stays consistent and can be restyled in minutes rather than hours.</p>`]
+ ],
+ videos:[
+  {id:'pG9JkAPLgs8',t:'Paragraph styles and character style basics',by:'InDesign tutorial',len:'Styles'},
+  {id:'_xKjTXsMdQM',t:'How to use paragraph and character styles',by:'Beginner tutorial',len:'Styles'},
+  {id:'b3zIToPMEO4',t:'Create paragraph styles quickly',by:'CreativePro, Erica Gamet',len:'Styles'},
+  {id:'D4Bk0VLQuHM',t:'Threading text frames in InDesign',by:'InDesign tutorial',len:'Threading'},
+  {id:'0ylweMAXxdg',t:'Find and apply paragraph styles using Find/Change',by:'InDesign tutorial',len:'Find/Change'}
+ ],
+ yt:'indesign paragraph styles character styles threading',
+ links:[
+  ['Adobe Learn: Format text','Official beginner tutorial on text and styles','https://www.adobe.com/learn/indesign/web/text-formatting-overview',1],
+  ['Adobe: Paragraph and character styles','Create, edit, load and override styles','https://helpx.adobe.com/indesign/using/paragraph-character-styles.html',0],
+  ['Adobe Fonts','Browse and activate fonts with your Adobe ID','https://fonts.adobe.com/',0],
+  ['Butterick: Practical Typography','Free, respected guide to type and readability','https://practicaltypography.com/',0]
+ ]
+},
+
+/* ---------- 3. IMAGES, FRAMES AND COLOUR ---------- */
+{
+ id:'colour', name:'Images, Frames & Colour', short:'Colour', accent:'var(--turmeric)', tag:'Session 4', tag2:'Unit 1',
+ intro:'InDesign does not edit images; it places and frames them. Learn frame fitting, the Links panel and effective PPI, then the most important variable in textile: colour, from swatches and colour groups to Pantone TCX and object styles.',
+ widget:'ppi',
+ learn:`
+  <div class="sub"><span class="dot"></span>Frames and content</div>
+  <ul>
+    <li>An image sits inside a <span class="kw">graphic frame</span>. The frame and its content are two objects: the <span class="kw">Selection tool</span> moves the frame, the <span class="kw">content grabber</span> (the donut in the centre) moves the image inside it.</li>
+    <li>The Rectangle Frame tool (<span class="kbd">F</span>) draws an empty frame shown with an X, a placeholder for an image.</li>
+    <li>Transform with the Control panel: scale, rotate, shear, flip. Scaling the content changes its effective resolution.</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Fitting commands</div>
+  <div class="tblw"><table class="ref">
+    <tr><th>Command</th><th>Result</th><th>Use for</th></tr>
+    <tr><td><b>Fill Frame Proportionally</b></td><td>Image fills the frame, some edges cropped</td><td>Fabric close-ups, full-bleed photos</td></tr>
+    <tr><td><b>Fit Content Proportionally</b></td><td>Whole image visible, may leave empty space</td><td>Garment flats, sketches that must not be cropped</td></tr>
+    <tr><td><b>Content-Aware Fit</b></td><td>AI chooses the best crop for the subject</td><td>Quick moodboard grids</td></tr>
+    <tr><td><b>Frame Fitting Options + Auto-Fit</b></td><td>Fitting rule saved on the frame; image refits when the frame is resized</td><td>Reusable image frames in templates</td></tr>
+  </table></div>
+
+  <div class="sub"><span class="dot"></span>Links and effective PPI</div>
+  <ul>
+    <li>Placed images are <span class="kw">linked</span>, not embedded. The InDesign file stores a low-res preview and a path to the original.</li>
+    <li><span class="path">Window &gt; Links</span> (<span class="kbd">Ctrl+Shift+D</span>) shows each image, its status (red stop sign = missing, yellow triangle = modified) and its <span class="kw">Actual PPI</span> and <span class="kw">Effective PPI</span>.</li>
+    <li><span class="kw">Effective PPI = Actual PPI / scale</span>. A 300 ppi image enlarged to 200% has an effective PPI of 150, too low for print.</li>
+    <li>Targets: about <span class="kw">300 ppi</span> for print, 144 to 150 ppi for screen PDF and EPUB.</li>
+  </ul>
+  <div class="def warn"><b>Common mistake:</b> enlarging a small web image to fill an A4 page. It looks fine on screen at low zoom but prints soft and pixelated. Check Effective PPI in the Links panel before export.</div>
+
+  <div class="sub"><span class="dot"></span>Colour: swatches and groups</div>
+  <ul>
+    <li><span class="path">Window &gt; Color &gt; Swatches</span> (<span class="kbd">F5</span>). Always use <span class="kw">named swatches</span>, not unnamed colours mixed in the Color panel, so colours can be updated globally.</li>
+    <li><span class="kw">Colour groups</span> organise swatches into a collection palette, e.g. "SS27 Monsoon".</li>
+    <li><span class="kw">Process colour</span> is printed from CMYK inks. <span class="kw">Spot colour</span> is a premixed ink (such as a Pantone ink) printed on its own plate.</li>
+    <li><span class="kw">CMYK</span> for print, <span class="kw">RGB</span> for screen output (interactive PDF, EPUB, Publish Online).</li>
+    <li><span class="kw">Tints</span> are lighter percentages of a swatch, linked to the parent colour.</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Pantone TCX: the textile colour standard</div>
+  <p><span class="kw">TCX</span> codes (for example 19-4052 TCX) belong to the Pantone Fashion, Home + Interiors system and refer to dyed <span class="kw">cotton</span> swatches. Mills and suppliers use them to approve a <span class="kw">lab dip</span> (a dyed fabric sample).</p>
+  <ul>
+    <li>Name each swatch with its TCX code so the code travels with the document, e.g. "19-4052 TCX Classic Blue".</li>
+    <li>Since 2022, full Pantone libraries in Adobe apps need a <span class="kw">Pantone Connect</span> licence. Without one, create the swatch from published values and keep the TCX code in the name.</li>
+  </ul>
+  <div class="def tex"><b>Screen is not fabric:</b> an on-screen swatch is only an approximation. Final colour is judged against the physical TCX swatch and the lab dip under standard light, never against a monitor.</div>
+
+  <div class="sub"><span class="dot"></span>Object styles</div>
+  <p><span class="path">Window &gt; Styles &gt; Object Styles</span> saves frame formatting: fill, stroke, corner, drop shadow, text wrap, frame fitting and even a paragraph style. Build one for swatch chips, one for image frames and one for callout boxes; every repeat then matches and updates together.</p>
+
+  <div class="sub"><span class="dot"></span>AI image tools inside InDesign</div>
+  <p>Recent releases add Firefly-powered tools such as <span class="kw">Generative Expand</span> (extends an image to fill a frame) and text-to-image generation. Use them for placeholders and ideation only, and label any generated content in your submissions.</p>
+ `,
+ cards:[
+  ['Graphic frame','Container that holds a placed image.'],
+  ['Content grabber','Donut in the frame centre; moves the image inside the frame.'],
+  ['Fill Frame Proportionally','Image fills the frame; edges may be cropped.'],
+  ['Fit Content Proportionally','Whole image visible inside the frame.'],
+  ['Auto-Fit','Image refits automatically when the frame is resized.'],
+  ['Linked image','Placed file stored outside InDesign, referenced by path.'],
+  ['Links panel','Shows link status and actual/effective PPI.'],
+  ['Effective PPI','Actual PPI divided by scale; what will really print.'],
+  ['Missing link','Red stop sign in Links panel: file moved or renamed.'],
+  ['Modified link','Yellow triangle: the original changed; update the link.'],
+  ['Swatch','Named, reusable colour that can be updated globally.'],
+  ['Colour group','Folder of swatches forming a collection palette.'],
+  ['Spot colour','Premixed ink printed on its own plate (e.g. Pantone).'],
+  ['Process colour','Colour printed from CMYK inks.'],
+  ['Pantone TCX','Fashion, Home + Interiors cotton swatch code used by mills.'],
+  ['Lab dip','Dyed fabric sample checked against the target colour.'],
+  ['Object style','Saved frame formatting: fill, stroke, effects, fitting.']
+ ],
+ quiz:[
+  {s:'A 300 ppi photo is scaled to 200% in InDesign. Its effective PPI is:',o:['600','300','150','75'],a:2,e:'Effective PPI = 300 / 2 = 150.'},
+  {s:'Which command keeps the whole garment flat visible without cropping?',o:['Fill Frame Proportionally','Fit Content Proportionally','Content-Aware Fit','Center Content'],a:1,e:'Fit Content Proportionally shows all of the image.'},
+  {s:'A red stop sign in the Links panel means:',o:['The image is RGB','The link is missing','The image is low-res','The image is embedded'],a:1,e:'Missing link: the file was moved, renamed or deleted.'},
+  {s:'Pantone TCX codes refer to:',o:['Coated paper inks','Dyed cotton textile swatches','Screen RGB values','Web colours'],a:1,e:'TCX is the textile cotton edition of Pantone Fashion, Home + Interiors.'},
+  {s:'Why use named swatches instead of mixing colours in the Color panel?',o:['They print faster','They can be updated globally and are easy to manage','They are always RGB','They add bleed'],a:1,e:'Change a swatch once and every object using it updates.'},
+  {s:'Which panel shows an image effective PPI?',o:['Pages','Links','Layers','Swatches'],a:1,e:'The Links panel info section shows actual and effective PPI.'},
+  {s:'A spot colour is:',o:['A mix of CMYK','A premixed ink printed on its own plate','An RGB colour','A tint'],a:1,e:'Spot colours are premixed inks such as Pantone.'},
+  {s:'You need every swatch chip in a tech pack to have the same stroke and corner radius. Use:',o:['A character style','An object style','A layer','A GREP style'],a:1,e:'Object styles store frame formatting.'},
+  {s:'Why can an on-screen colour not be used to approve fabric?',o:['Monitors vary and screens show light, not dye on fibre','InDesign cannot show colour','Pantone is not allowed','Swatches are always grey'],a:0,e:'Screens are approximations; fabric is judged against the physical swatch and lab dip.'},
+  {s:'The donut-shaped content grabber is used to:',o:['Rotate the frame','Move the image inside its frame','Delete the image','Add text wrap'],a:1,e:'It selects and moves the content independently of the frame.'},
+  {s:'Which colour mode suits an interactive PDF read on screen?',o:['CMYK','RGB','Spot only','Grayscale only'],a:1,e:'Screen outputs use RGB.'}
+ ],
+ exam:{sec:'Section A (effective PPI calculation, spot vs process, TCX) and Section B (explain colour management for a textile document).',
+  chips:['Fitting commands','Links panel and effective PPI','Swatches and colour groups','Spot vs process, CMYK vs RGB','Pantone TCX and lab dips','Object styles'],
+  tip:'Show the formula when asked about resolution: effective PPI = actual PPI / scale. Then judge it against the target: 300 ppi for print, about 150 ppi for screen.'},
+ notes:[
+  ['Explain effective resolution and how you would check it before printing a textile portfolio.','10',`
+   <p><b>Actual PPI</b> is the resolution stored in the image file. <b>Effective PPI</b> is the resolution after it has been scaled in the layout: effective PPI = actual PPI / scale. Enlarging lowers it; reducing raises it.</p>
+   <p><b>Example:</b> a 3000 px wide fabric scan placed 210 mm wide gives 3000 / (210 / 25.4) = about 363 ppi, safe for print. The same scan enlarged to 420 mm gives about 181 ppi, too low.</p>
+   <p><b>How to check:</b> open the Links panel, select each image and read Effective PPI in the Link Info section; or build a Preflight profile that flags images below 250 ppi.</p>
+   <p><b>Targets:</b> about 300 ppi for print, about 150 ppi for screen and EPUB.</p>
+   <p><b>Fix:</b> rescan or re-shoot at higher resolution, use a smaller frame, or crop less. Upscaling a low-res image does not add real detail.</p>`],
+  ['Discuss colour management for a textile design document, including swatches, colour groups, spot vs process colour and Pantone TCX.','10',`
+   <p><b>Swatches:</b> every colour is saved as a named swatch so it can be reused and updated globally. Unnamed colours are avoided.</p>
+   <p><b>Colour groups:</b> the collection palette is grouped (e.g. "AW27 Indigo Story") and can be shared through CC Libraries with Illustrator flats.</p>
+   <p><b>Process vs spot:</b> process colours are built from CMYK inks; spot colours are premixed inks printed on their own plate. Most portfolios print in process; a brand colour may be a spot ink.</p>
+   <p><b>Colour mode by output:</b> CMYK for print PDFs, RGB for interactive PDF, EPUB and Publish Online.</p>
+   <p><b>Pantone TCX:</b> the textile standard used by mills. The TCX code is written into the swatch name so it travels with the document, and fabric is approved against physical TCX swatches and lab dips, never the screen.</p>
+   <p><b>Conclusion:</b> consistent, named, correctly specified colour is how a design reaches production accurately.</p>`],
+  ['Compare the frame fitting options in InDesign and explain where each is useful.','10',`
+   <ul>
+    <li><b>Fill Frame Proportionally:</b> scales the image to fill the frame without distortion; some edges are cropped. Ideal for full-bleed fabric photographs and moodboard tiles.</li>
+    <li><b>Fit Content Proportionally:</b> scales the image so all of it is visible; may leave space. Ideal for flats and technical drawings that must not lose detail.</li>
+    <li><b>Fit Frame to Content / Fit Content to Frame:</b> resizes one to the other; the second can distort, so use with care.</li>
+    <li><b>Content-Aware Fit:</b> uses Adobe Sensei to find the subject and crop around it; quick for grids.</li>
+    <li><b>Frame Fitting Options with Auto-Fit:</b> stores the rule on the frame, so images refit when the frame changes. Combined with an object style it builds reliable template frames.</li>
+   </ul>`]
+ ],
+ videos:[
+  {id:'QsalYCjqt1k',t:'Understanding frame fitting options for images',by:'Terry White, Adobe',len:'Frames'},
+  {id:'rMFygmiReKA',t:'Fit images to frames automatically with object styles',by:'InDesign tutorial',len:'Frames'},
+  {id:'KbcT9mW1aY4',t:'Effective PPI from Photoshop to InDesign',by:'Resolution guide',len:'PPI'},
+  {id:'HgTZD1cbmNo',t:'How to create a colour group in InDesign',by:'Quick tip',len:'Colour'},
+  {id:'kZCTAcNhXwU',t:'Using and selecting Pantone colours',by:'Colour tutorial',len:'Pantone'},
+  {id:'49Sg5szkquc',t:'Object styles in InDesign: a complete guide',by:'InDesign tutorial',len:'Styles'}
+ ],
+ yt:'indesign swatches pantone frame fitting effective ppi',
+ links:[
+  ['Adobe: Swatches','Create, group and manage swatches','https://helpx.adobe.com/indesign/using/swatches.html',0],
+  ['Adobe: Object styles','Saved formatting for frames and graphics','https://helpx.adobe.com/indesign/using/object-styles.html',0],
+  ['Pantone: Fashion, Home + Interiors guide','The TCX textile colour standard','https://www.pantone.com/products/fashion-home-interiors/fashion-home-interiors-color-guide',0],
+  ['Pantone: Cotton Swatch Card (TCX)','Single cotton swatch cards used for approvals','https://www.pantone.com/products/fashion-home-interiors/cotton-swatch-card',0]
+ ]
+},
+
+/* ---------- 4. GRIDS, PARENT PAGES AND LAYOUT ---------- */
+{
+ id:'grids', name:'Grids & Parent Pages', short:'Grids', accent:'var(--leaf)', tag:'Session 5', tag2:'Unit 2',
+ intro:'The skeleton of every portfolio: margins, columns, guides and modular grids, parent pages with automatic page numbers, sections, text variables, text wrap and alignment. Build it once and every page falls into place.',
+ widget:null,
+ learn:`
+  <div class="sub"><span class="dot"></span>Grids and guides</div>
+  <ul>
+    <li><span class="path">Layout &gt; Margins and Columns</span> changes margins and column guides for selected pages.</li>
+    <li><span class="path">Layout &gt; Create Guides</span> builds a <span class="kw">modular grid</span> of rows and columns with a gutter, e.g. 3 rows x 4 columns, 6 mm gutter, fitted to margins.</li>
+    <li>Drag <span class="kw">ruler guides</span> from the rulers (<span class="kbd">Ctrl+R</span> shows rulers). <span class="kw">Smart guides</span> appear while dragging to help you align.</li>
+    <li>The <span class="kw">baseline grid</span> (set in Preferences &gt; Grids) lines text up across columns so lines sit level on both sides of a spread.</li>
+  </ul>
+  <div class="def"><b>Why a grid:</b> it gives consistent positions for images and captions on every page, speeds up decisions and makes a portfolio look designed rather than assembled.</div>
+
+  <div class="sub"><span class="dot"></span>Parent pages (formerly master pages)</div>
+  <ul>
+    <li><span class="path">Window &gt; Pages</span> (<span class="kbd">F12</span>). Parent pages sit at the top of the Pages panel: <span class="kw">A-Parent</span>, <span class="kw">B-Parent</span> and so on.</li>
+    <li>Items on a parent appear on every page it is applied to: page numbers, running headers, logo, footer line, grid.</li>
+    <li>Make different parents for different page types: A-Grid (text and image pages), B-Bleed (full-bleed images, no page number), C-Section opener.</li>
+    <li>Rename a parent through Parent Options in the panel menu, e.g. "A-Grid", "B-Bleed".</li>
+    <li>To edit a parent item on one page only, <span class="kbd">Ctrl+Shift</span>+click it to <span class="kw">override</span> it.</li>
+    <li>A parent can be <span class="kw">based on</span> another parent, so shared footers are set once.</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Automatic page numbers and sections</div>
+  <ul>
+    <li>On the parent, draw a text frame and choose <span class="path">Type &gt; Insert Special Character &gt; Markers &gt; Current Page Number</span>. The parent shows "A"; each page shows its real number.</li>
+    <li><span class="path">Layout &gt; Numbering &amp; Section Options</span> restarts numbering (e.g. the cover unnumbered, project pages from 1) or adds a section prefix.</li>
+    <li><span class="kw">Text variables</span> (<span class="path">Type &gt; Text Variables</span>) create running headers that pick up the current project title from a paragraph style automatically.</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Text wrap, align and spacing</div>
+  <ul>
+    <li><span class="path">Window &gt; Text Wrap</span> (<span class="kbd">Ctrl+Alt+W</span>): wrap around bounding box, around object shape, jump object. Use object shape to run copy around a cut-out garment.</li>
+    <li><span class="path">Window &gt; Object &amp; Layout &gt; Align</span> (<span class="kbd">Shift+F7</span>): align and distribute frames evenly.</li>
+    <li>The <span class="kw">Gap tool</span> (<span class="kbd">U</span>) adjusts the space between frames, resizing several at once.</li>
+    <li>Placing several images: load the place cursor with many files and press the arrow keys while dragging to build a grid of frames in one go (gridify).</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Appealing layouts</div>
+  <ul>
+    <li><span class="kw">Hierarchy</span>: one dominant image per spread, then supporting images and text.</li>
+    <li><span class="kw">White space</span> gives fabric images room and a premium feel.</li>
+    <li><span class="kw">Rhythm</span>: alternate full-bleed spreads with grid spreads so the portfolio has pace.</li>
+    <li><span class="kw">Reading patterns</span>: viewers scan in Z or F shapes; place the key image and title on that path.</li>
+  </ul>
+ `,
+ cards:[
+  ['Modular grid','Rows and columns with gutters: Layout > Create Guides.'],
+  ['Ruler guide','Guide dragged from the ruler for custom alignment.'],
+  ['Smart guides','Temporary guides that appear while you drag.'],
+  ['Baseline grid','Horizontal grid that lines text up across columns.'],
+  ['Parent page','Template page whose items appear on every page it is applied to.'],
+  ['Override parent item','Ctrl+Shift+click to edit a parent item on one page.'],
+  ['Current Page Number','Marker that shows the correct number on each page.'],
+  ['Numbering & Section Options','Restart or change page numbering for a section.'],
+  ['Text variable','Auto text such as a running header from a style.'],
+  ['Pages panel','F12: add, move and apply parents to pages.'],
+  ['Text wrap','Makes text flow around a frame or object shape.'],
+  ['Align panel','Aligns and distributes selected objects.'],
+  ['Gap tool','Adjusts the space between frames directly.'],
+  ['Spread','Two facing pages viewed together.'],
+  ['White space','Intentional empty space that gives focus.']
+ ],
+ quiz:[
+  {s:'Page numbers that update themselves are created with:',o:['Typing numbers on each page','The Current Page Number marker on a parent page','A GREP style','Text wrap'],a:1,e:'Insert the Current Page Number marker in a text frame on the parent.'},
+  {s:'To change one parent item on a single page only, you:',o:['Delete the parent','Ctrl+Shift+click to override it','Use Text Wrap','Unlink the page'],a:1,e:'Overriding releases the item for local editing on that page.'},
+  {s:'Which command builds a 3 x 4 modular grid with gutters?',o:['Layout > Create Guides','Object > Fitting','Type > Text Variables','File > Document Setup'],a:0,e:'Create Guides sets rows, columns and gutter.'},
+  {s:'The baseline grid is used to:',o:['Align text lines across columns','Set bleed','Number pages','Create tables'],a:0,e:'It keeps text lines level across columns and facing pages.'},
+  {s:'A full-bleed fabric spread should not show a page number. Best approach:',o:['Delete the number by hand on each page','Apply a B-Bleed parent without a page number','Hide the Pages panel','Use a character style'],a:1,e:'A separate parent for bleed pages keeps it clean and consistent.'},
+  {s:'Text should flow around the outline of a cut-out garment image. Choose:',o:['Wrap around bounding box','Wrap around object shape','Jump object','No wrap'],a:1,e:'Object shape follows the clipping path or alpha edge.'},
+  {s:'Running headers that show the current project title are made with:',o:['Text variables','Layers','Swatches','Hyperlinks'],a:0,e:'A Running Header text variable picks up text in a chosen style.'},
+  {s:'The cover should be unnumbered and the first project page should be page 1. Use:',o:['Numbering & Section Options','Document Setup','Preflight','Story Editor'],a:0,e:'Start a new section with page numbering at 1.'},
+  {s:'Which tool adjusts the space between two frames directly?',o:['Direct Selection','Gap tool','Pen tool','Type tool'],a:1,e:'The Gap tool (U) resizes adjacent frames by moving the gap.'},
+  {s:'The Pages panel shortcut is:',o:['F5','F7','F11','F12'],a:3,e:'F12 opens the Pages panel.'}
+ ],
+ exam:{sec:'Strong in Section B (parent pages, grids) and every Section C layout plan.',
+  chips:['Margins, columns, modular grid','Parent pages and overrides','Auto page numbers','Sections and text variables','Text wrap and align'],
+  tip:'Name your parents in a Section C answer: "A-Grid with page numbers and running header, B-Bleed for full-page fabric images, C-Opener for each project". It proves you plan structure, not just pages.'},
+ notes:[
+  ['What are parent pages? Explain how you would use them in a 16-page textile lookbook.','10',`
+   <p><b>Parent pages</b> (called master pages before InDesign 2022) are template pages. Anything placed on a parent appears on every document page it is applied to, and changes to the parent update all those pages.</p>
+   <p><b>Plan for a lookbook:</b></p>
+   <ul>
+    <li><b>A-Grid:</b> margins, a 4-column modular grid, automatic page number, running header from a text variable, footer line.</li>
+    <li><b>B-Bleed:</b> no page furniture, for full-bleed hero images.</li>
+    <li><b>C-Story opener:</b> large title frame and a coloured band, based on A so the footer is shared.</li>
+   </ul>
+   <p><b>Applying:</b> drag parents onto pages in the Pages panel. Use Ctrl+Shift+click to override a single item if one page needs a change.</p>
+   <p><b>Benefit:</b> consistency, speed, and global changes made once.</p>`],
+  ['Explain the role of grids in layout design and how to set them up in InDesign.','10',`
+   <p><b>Purpose:</b> grids divide the page into consistent units so images, text and captions align, decisions are faster and the document looks coherent.</p>
+   <p><b>Setting up:</b></p>
+   <ol>
+    <li>Set margins and columns in New Document or Layout &gt; Margins and Columns.</li>
+    <li>Layout &gt; Create Guides: e.g. 3 rows x 4 columns, 6 mm gutter, fitted to margins, for a modular grid.</li>
+    <li>Set a baseline grid in Preferences &gt; Grids matched to the body leading, so text aligns across columns.</li>
+    <li>Place the grid on the parent page so every page shares it.</li>
+   </ol>
+   <p><b>Using it:</b> images span 1, 2 or 4 modules; captions sit in single columns; white space is planned, not accidental.</p>`],
+  ['How are page numbering, sections and text variables managed in a long document?','10',`
+   <p><b>Automatic page numbers:</b> a text frame on the parent page with the Current Page Number marker shows the correct number on each page.</p>
+   <p><b>Sections:</b> Numbering &amp; Section Options starts a new section, restarts numbering (the cover and contents can use roman numerals or no number) and can add a prefix such as "P1-".</p>
+   <p><b>Text variables:</b> a Running Header variable reads text set in a chosen paragraph style (e.g. Project Title) on that page and displays it in the header automatically. Other variables include file name, date and chapter number.</p>
+   <p><b>Result:</b> numbering and headers stay correct when pages are added, moved or deleted.</p>`]
+ ],
+ videos:[
+  {id:'p8E3_ZlBN0A',t:'Master / parent pages explained',by:'InDesign tutorial',len:'Parents'},
+  {id:'Ib6TzB71rFU',t:'Parent pages tutorial in Adobe InDesign',by:'How-to',len:'Parents'},
+  {id:'38IpuKR0gZs',t:'Multiple master (parent) pages',by:'InDesign tutorial',len:'Parents'},
+  {id:'-U_Ceax8Gx8',t:'How to gridify and thread text frames',by:'InDesign tutorial',len:'Grids'},
+  {id:'Ywk5ZsffZRc',t:'InDesign pages for beginners',by:'Layout basics',len:'Pages'}
+ ],
+ yt:'indesign parent pages modular grid page numbers',
+ links:[
+  ['Adobe: Parent pages','Create, apply and override parent pages','https://helpx.adobe.com/indesign/using/master-pages.html',0],
+  ['Adobe: Grids','Baseline and document grids','https://helpx.adobe.com/indesign/using/grids.html',0],
+  ['Adobe: Numbering pages','Page numbers and sections','https://helpx.adobe.com/indesign/using/numbering-pages-chapters-sections.html',0],
+  ['Adobe: Text wrap','Wrap text around objects','https://helpx.adobe.com/indesign/using/text-wrap.html',0]
+ ]
+},
+/* ---------- 5. MOODBOARDS AND LOOKBOOKS ---------- */
+{
+ id:'mood', name:'Moodboards & Lookbooks', short:'Lookbooks', accent:'var(--rani)', tag:'Session 6', tag2:'Unit 2',
+ intro:'The applied studio block: building moodboards and lookbooks that tell a collection story. Collage with control, image sequencing, editorial type, and how to use generative imagery for ideation honestly and critically.',
+ widget:null,
+ learn:`
+  <div class="sub"><span class="dot"></span>Moodboard vs lookbook vs portfolio</div>
+  <div class="tblw"><table class="ref">
+    <tr><th>Document</th><th>Purpose</th><th>Typical content</th></tr>
+    <tr><td><b>Moodboard</b></td><td>Sets the direction of a collection before design</td><td>Inspiration images, palette, textures, keywords, motif sketches</td></tr>
+    <tr><td><b>Lookbook</b></td><td>Shows the finished collection as a styled story</td><td>Styled photographs or renders, outfit names, minimal text</td></tr>
+    <tr><td><b>Portfolio</b></td><td>Shows the designer's range and process</td><td>Several projects, process, final work, CV</td></tr>
+    <tr><td><b>Line sheet</b></td><td>Sales tool for buyers</td><td>Flats, style numbers, colourways, prices</td></tr>
+  </table></div>
+
+  <div class="sub"><span class="dot"></span>Building a moodboard in InDesign</div>
+  <ol>
+    <li>Start from a grid (Topic 4) so the collage has order, even when it looks loose.</li>
+    <li>Select many images in <span class="path">File &gt; Place</span>, then drag and press the <span class="kbd">arrow keys</span> while dragging to make a grid of frames in one go.</li>
+    <li>Use <span class="kw">Fill Frame Proportionally</span> so every tile is filled.</li>
+    <li>Add the <span class="kw">palette strip</span> as swatch chips with an object style; name each with its TCX code.</li>
+    <li>Add 3 to 5 <span class="kw">keywords</span> in a display style. Few words, strong type.</li>
+    <li>Use <span class="kw">Effects</span> (<span class="kbd">Ctrl+Alt+M</span>): blend modes such as Multiply let a fabric texture sit over type or a sketch.</li>
+    <li>Group related items (<span class="kbd">Ctrl+G</span>) and lock finished areas.</li>
+  </ol>
+  <div class="def tex"><b>Textile tip:</b> include a close-up of real fabric, yarn or a print motif at true scale next to the inspiration image. Buyers and tutors read texture and scale, not only colour.</div>
+
+  <div class="sub"><span class="dot"></span>Lookbook layout principles</div>
+  <ul>
+    <li><span class="kw">Sequencing</span>: open strong, build a rhythm (hero spread, detail spread, group spread), end strong.</li>
+    <li><span class="kw">Pairing</span>: on facing pages, pair a full look with a fabric detail, or two looks that share a colourway.</li>
+    <li><span class="kw">Editorial type</span>: large, sparse headings; small captions for look numbers and fabric content.</li>
+    <li><span class="kw">Consistent crops</span>: keep the horizon, head room and model scale similar across looks.</li>
+    <li><span class="kw">Colour stories</span>: group looks by colourway so the palette reads as a sequence.</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Aligning graphics</div>
+  <ul>
+    <li>Align and Distribute (<span class="kbd">Shift+F7</span>) for rows of flats and swatches.</li>
+    <li><span class="kw">Key object</span>: click one selected object again to make it the anchor others align to.</li>
+    <li><span class="kw">Smart spacing</span> guides show equal gaps while dragging.</li>
+    <li>Place Illustrator flats as <span class="kw">.ai</span> or <span class="kw">PDF</span> to keep them vector and sharp. <span class="path">Object &gt; Object Layer Options</span> shows or hides Illustrator layers inside InDesign.</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Generative imagery: use and critique</div>
+  <p>InDesign now includes Firefly-powered tools (text to image, Generative Expand). They are useful for quick placeholders and early ideation, but they often get textiles wrong.</p>
+  <ul>
+    <li>Check <span class="kw">weave and knit structure</span>: generated twill lines, knit loops and selvedges are often impossible.</li>
+    <li>Check <span class="kw">pattern repeats</span>: motifs drift, merge or fail to repeat.</li>
+    <li>Check <span class="kw">construction</span>: seams, plackets, buttons and drape that could not be made.</li>
+    <li>Check <span class="kw">colour</span>: it is not a TCX match.</li>
+    <li>State where and why you used generated images, and replace placeholders with your own work before submission.</li>
+  </ul>
+ `,
+ cards:[
+  ['Moodboard','Visual direction for a collection: images, palette, texture, keywords.'],
+  ['Lookbook','Styled presentation of a finished collection.'],
+  ['Line sheet','Buyer document with flats, style numbers, colourways, prices.'],
+  ['Gridify','Press arrow keys while placing to create a grid of frames.'],
+  ['Effects panel','Ctrl+Alt+M: opacity, blend modes, shadows, feathers.'],
+  ['Multiply blend','Lets texture darken what is underneath, like ink on paper.'],
+  ['Key object','The anchor object others align to in the Align panel.'],
+  ['Object Layer Options','Show or hide layers of a placed .ai, .psd or PDF.'],
+  ['Sequencing','Ordering spreads to create rhythm and story.'],
+  ['Colour story','Group of looks or images sharing a palette.'],
+  ['Generative Expand','Firefly tool that extends an image to fill a frame.'],
+  ['Placeholder imagery','Temporary images replaced with own work before submission.']
+ ],
+ quiz:[
+  {s:'Which document mainly sets the creative direction before designing a collection?',o:['Tech pack','Moodboard','Line sheet','Invoice'],a:1,e:'A moodboard defines direction: imagery, palette, texture, keywords.'},
+  {s:'While placing many images, which action creates a grid of frames in one drag?',o:['Hold Shift','Press the arrow keys while dragging','Press W','Double-click'],a:1,e:'Arrow keys add or remove rows and columns of frames (gridify).'},
+  {s:'You want a fabric texture to darken the sketch beneath it. Use the blend mode:',o:['Screen','Multiply','Normal','Luminosity'],a:1,e:'Multiply darkens, like layering ink.'},
+  {s:'Illustrator flats should be placed as .ai or PDF because:',o:['They become editable text','They stay vector and sharp at any size','They become RGB','They add bleed'],a:1,e:'Vector placement keeps line work crisp.'},
+  {s:'Which is a common error in AI-generated textile images?',o:['Perfect weave structure','Impossible weave, knit or repeat structure','Accurate TCX colour','Correct seam allowances'],a:1,e:'Generated textiles often show structures that cannot be woven or knitted.'},
+  {s:'A buyer document listing flats, style numbers and prices is a:',o:['Moodboard','Line sheet','Lookbook','Process journal'],a:1,e:'Line sheets support wholesale buying.'},
+  {s:'To align a row of swatches to one fixed swatch, set that swatch as the:',o:['Parent','Key object','Anchor point','Text wrap'],a:1,e:'Click a selected object again to make it the key object.'},
+  {s:'In a lookbook, pairing a full look with its fabric detail on facing pages mainly builds:',o:['File size','Narrative and rhythm','Bleed','Page numbers'],a:1,e:'Pairing and sequencing create the story.'},
+  {s:'Before submission, generated placeholder images should be:',o:['Left in without comment','Replaced with your own work and their use declared','Converted to CMYK only','Moved to the pasteboard'],a:1,e:'Declare use and replace placeholders with original work.'},
+  {s:'Object Layer Options lets you:',o:['Show or hide layers inside a placed Illustrator or PDF file','Create parent pages','Export EPUB','Make tables'],a:0,e:'It controls visibility of layers in placed files.'}
+ ],
+ exam:{sec:'Section B (differences between moodboard, lookbook and portfolio; critique of AI imagery) and Section C (plan a lookbook).',
+  chips:['Moodboard vs lookbook vs portfolio','Gridified image placement','Effects and blend modes','Sequencing and pairing','Critique of generative imagery'],
+  tip:'For an AI question, give a balanced answer: one or two genuine uses (ideation, placeholders) and at least three textile-specific weaknesses (weave, repeat, construction, colour), then your rule for declaring use.'},
+ notes:[
+  ['Describe the process of creating a moodboard for a textile collection in InDesign.','10',`
+   <ol>
+    <li><b>Brief and theme:</b> define the season, customer and 3 to 5 keywords.</li>
+    <li><b>Set-up:</b> landscape A3 or a spread, a modular grid on the parent page.</li>
+    <li><b>Collect and place:</b> place many images at once and press arrow keys while dragging to gridify; Fill Frame Proportionally for clean tiles.</li>
+    <li><b>Palette:</b> build swatches named with TCX codes, grouped as a colour group, shown as chips with an object style.</li>
+    <li><b>Texture and motif:</b> add fabric close-ups and motif sketches at true scale; use Multiply to layer texture.</li>
+    <li><b>Type:</b> a few keywords in a display paragraph style; small captions for sources.</li>
+    <li><b>Refine:</b> adjust hierarchy so one hero image leads; check alignment; credit image sources.</li>
+    <li><b>Output:</b> export an interactive PDF or JPEG for review, or a print PDF for the studio wall.</li>
+   </ol>`],
+  ['Critically discuss the use of generative AI imagery in textile design documents.','10',`
+   <p><b>Uses:</b> rapid ideation, testing a layout before photographs exist, extending a background with Generative Expand, exploring colour moods.</p>
+   <p><b>Limitations specific to textiles:</b></p>
+   <ul>
+    <li>Weave and knit structures that cannot be produced.</li>
+    <li>Print repeats that drift, merge or do not tile.</li>
+    <li>Garment construction details (seams, closures, drape) that are impossible.</li>
+    <li>Colour that does not match any TCX standard.</li>
+    <li>Questions of originality, copyright and representation.</li>
+   </ul>
+   <p><b>Responsible practice:</b> use generated images only as placeholders or references, label them, check Content Credentials, and replace them with original work before submission. The designer remains responsible for accuracy.</p>`],
+  ['Explain layout principles that make a fashion lookbook effective.','10',`
+   <p><b>Hierarchy:</b> one dominant image per spread. <b>Sequencing:</b> a planned order of hero, detail and group spreads gives rhythm. <b>Pairing:</b> facing pages relate (look and fabric detail, or two looks in one colourway).</p>
+   <p><b>White space:</b> lets clothing breathe and signals a premium brand. <b>Consistent crops and scale:</b> models and garments appear at similar sizes so the eye compares looks easily.</p>
+   <p><b>Typography:</b> minimal, editorial: large sparse titles, small captions for look number and fabric content, both as paragraph styles.</p>
+   <p><b>Colour story:</b> looks grouped by colourway. <b>Grid:</b> a parent page grid keeps everything aligned even in loose layouts.</p>`]
+ ],
+ videos:[
+  {id:'iH0YjaddXEI',t:'How to make a fashion lookbook in InDesign',by:'Lookbook tutorial',len:'Lookbook'},
+  {id:'mB7E7nSdtXg',t:'Introduction to lookbook design in InDesign',by:'Course lesson 1',len:'Lookbook'},
+  {id:'RaOhA2E-2Ho',t:'How to create a fashion line sheet in InDesign',by:'Fashion tutorial',len:'Line sheet'},
+  {id:'CMY9PMNqRYo',t:'AI in InDesign: text to image and generative expand',by:'AI tools',len:'AI'},
+  {id:'RBFmjACtpDY',t:'Design a professional fashion magazine layout',by:'Editorial tutorial',len:'Editorial'}
+ ],
+ yt:'indesign fashion lookbook moodboard layout',
+ links:[
+  ['Envato Tuts+: Lookbook in InDesign','Step-by-step lookbook tutorial with examples','https://design.tutsplus.com/tutorials/how-to-create-a-lookbook-in-indesign--cms-108178',0],
+  ['Adobe: Effects and transparency','Blend modes, opacity and shadows','https://helpx.adobe.com/indesign/using/transparency.html',0],
+  ['Adobe: Generative AI in InDesign','Current AI features and how they work','https://helpx.adobe.com/indesign/desktop/generative-ai-features/ai-assistant-capabilities.html',0],
+  ['Behance: textile design','Real student and professional textile portfolios','https://www.behance.net/search/projects?search=textile%20design%20portfolio',0]
+ ]
+},
+
+/* ---------- 6. TABLES AND TECH PACKS ---------- */
+{
+ id:'tech', name:'Tables & Tech Packs', short:'Tech packs', accent:'var(--teal)', tag:'Sessions 7 and 8', tag2:'Unit 2',
+ intro:'A tech pack is a set of tables: bill of materials, points of measure, colourways, trims and care. Learn to build tables properly with table and cell styles, link spreadsheet data, then assemble a reusable tech pack template. Data Merge is the advanced extension.',
+ widget:null,
+ learn:`
+  <div class="sub"><span class="dot"></span>What goes into a tech pack</div>
+  <div class="tblw"><table class="ref">
+    <tr><th>Page</th><th>Content</th><th>InDesign feature</th></tr>
+    <tr><td><b>Cover / style summary</b></td><td>Style name and number, season, designer, date, version</td><td>Parent page, text variables</td></tr>
+    <tr><td><b>Flats</b></td><td>Front and back technical drawings</td><td>Placed .ai, Object Layer Options</td></tr>
+    <tr><td><b>Construction details</b></td><td>Callouts for seams, stitches, finishes</td><td>Object styles on callout boxes, anchored objects</td></tr>
+    <tr><td><b>Points of measure (POM)</b></td><td>Measurement points, sizes, tolerances</td><td>Table with header row, cell styles</td></tr>
+    <tr><td><b>Bill of materials (BOM)</b></td><td>Fabric, trims, supplier, quantity, colour</td><td>Linked Excel table</td></tr>
+    <tr><td><b>Colourways</b></td><td>Colour names and TCX codes per component</td><td>Swatch chips, colour group, table</td></tr>
+    <tr><td><b>Labels, packaging, care</b></td><td>Label placement, care symbols, fibre content</td><td>Glyphs, small tables</td></tr>
+  </table></div>
+
+  <div class="sub"><span class="dot"></span>Making tables</div>
+  <ul>
+    <li><span class="path">Table &gt; Create Table</span> (<span class="kbd">Ctrl+Alt+Shift+T</span>) draws a new table; <span class="path">Table &gt; Insert Table</span> puts one inside a text frame.</li>
+    <li><span class="path">Table &gt; Convert Text to Table</span> turns tab-separated text into a table.</li>
+    <li>Tables live inside text frames, so a long table can <span class="kw">thread</span> across pages.</li>
+    <li><span class="path">Table &gt; Table Options &gt; Headers and Footers</span>: a <span class="kw">header row</span> repeats at the top of every page or frame the table continues into.</li>
+    <li>Select cells with the Type tool; press <span class="kbd">Esc</span> in a cell to select the cell itself. Merge cells for group headings.</li>
+    <li><span class="kw">Tabs and tab leaders</span> (<span class="kbd">Ctrl+Shift+T</span>) are better than tables for simple lists such as "Fabric ........ 100% cotton".</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Table styles and cell styles</div>
+  <ul>
+    <li>A <span class="kw">cell style</span> holds cell insets, fills, strokes and the paragraph style for the text, e.g. "POM Header", "POM Body", "Tolerance".</li>
+    <li>A <span class="kw">table style</span> holds the outer border, alternating row fills and which cell style goes to the header rows, body rows and left column.</li>
+    <li>Change a style once and every POM table in the tech pack updates.</li>
+  </ul>
+  <div class="def"><b>The style chain:</b> paragraph style (the text) sits inside a cell style (the cell) which sits inside a table style (the whole table). Build them in that order.</div>
+
+  <div class="sub"><span class="dot"></span>Linked spreadsheet data</div>
+  <ul>
+    <li>Place an Excel file (<span class="kbd">Ctrl+D</span>, Show Import Options) to import a sheet or range as a table.</li>
+    <li>With <span class="path">Preferences &gt; File Handling &gt; Create Links When Placing Text and Spreadsheet Files</span> on, the table stays linked. When the merchandiser updates the BOM in Excel, update the link in the Links panel.</li>
+    <li>Apply table and cell styles after placing; on update, formatting can be preserved if you style with styles rather than by hand.</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Building the tech pack template</div>
+  <ol>
+    <li>Landscape A4, non-facing pages, a parent with header block (style no., season, version, page) using text variables.</li>
+    <li>A frame for front and back flats with an object style and Fit Content Proportionally.</li>
+    <li>Callout object style: stroke, small inset, numbered with a character style.</li>
+    <li>POM and BOM tables built with table and cell styles.</li>
+    <li>Colourway swatches named with TCX codes.</li>
+    <li>Save as <span class="kw">.indt</span> so every new style starts clean.</li>
+  </ol>
+
+  <div class="sub"><span class="dot"></span>Advanced: Data Merge</div>
+  <p><span class="path">Window &gt; Utilities &gt; Data Merge</span> combines a CSV or tab-delimited file with a template page. One row per colourway or style creates one page each. An image field needs an <span class="kw">@</span> at the start of its column name (e.g. <span class="kw">@Flat</span>) and the image path in each row. Forty colourway sheets from one template in seconds is the clearest proof that layout software beats manual work.</p>
+ `,
+ cards:[
+  ['Tech pack','Production document telling a factory exactly how to make a garment.'],
+  ['BOM','Bill of materials: fabrics, trims, suppliers, quantities.'],
+  ['POM','Points of measure: measurement points, sizes, tolerances.'],
+  ['Tolerance','Allowed plus or minus variation on a measurement.'],
+  ['Colourway','One colour version of a design, listed per component.'],
+  ['Convert Text to Table','Turns tab-separated text into a table.'],
+  ['Header row','Row that repeats when a table continues to a new frame.'],
+  ['Cell style','Saved cell formatting incl. insets, fills and paragraph style.'],
+  ['Table style','Saved table formatting incl. borders and cell styles by region.'],
+  ['Linked spreadsheet','Placed Excel table that can be updated from the Links panel.'],
+  ['Tab leader','Dots or characters filling a tab space, e.g. Fabric ..... Cotton.'],
+  ['Callout','Numbered note pointing to a construction detail.'],
+  ['Data Merge','Builds many pages from one template and a CSV file.'],
+  ['@ field','Data Merge column name starting with @ holds image paths.']
+ ],
+ quiz:[
+  {s:'Which part of a tech pack lists fabrics, trims, suppliers and quantities?',o:['POM','BOM','Line sheet','Moodboard'],a:1,e:'The bill of materials lists every material.'},
+  {s:'A long POM table continues onto a second page. Which feature repeats the size headings?',o:['Header rows','Text wrap','Parent page','GREP'],a:0,e:'Header rows repeat at the top of each continued frame.'},
+  {s:'Which style holds the paragraph style used inside table cells?',o:['Object style','Cell style','Character style','Layer'],a:1,e:'Cell styles include insets, fills, strokes and a paragraph style.'},
+  {s:'The correct order to build table formatting is:',o:['Table style, then cell, then paragraph','Paragraph style, then cell style, then table style','Only table style','Character, then object'],a:1,e:'Text style inside cell style inside table style.'},
+  {s:'To keep a placed Excel BOM updatable, turn on:',o:['Create Links When Placing Text and Spreadsheet Files','High Quality Display','Facing Pages','Overprint Preview'],a:0,e:'This File Handling preference keeps spreadsheets linked.'},
+  {s:'In Data Merge, a column for images must start with:',o:['#','@','$','!'],a:1,e:'Image fields begin with @, e.g. @Flat.'},
+  {s:'A tolerance of +/- 0.5 cm on chest width means:',o:['The chest can be 0.5 cm bigger or smaller and still pass','The chest is 0.5 cm','The size is optional','The fabric shrinks 0.5 cm'],a:0,e:'Tolerance is the permitted variation.'},
+  {s:'Tab-separated text pasted from email can become a table with:',o:['Table > Convert Text to Table','Object > Fitting','Type > Outline','Layout > Create Guides'],a:0,e:'Convert Text to Table uses tabs and returns as separators.'},
+  {s:'Why save the tech pack as .indt?',o:['It prints in Pantone','Each new style starts from a clean, untitled copy','It is smaller','It exports EPUB'],a:1,e:'Templates protect the original structure.'},
+  {s:'For a simple "Fibre ........ 100% Linen" list, the most efficient tool is:',o:['A table','Tabs with a dot leader','A parent page','A hyperlink'],a:1,e:'Tab leaders handle simple two-column lists neatly.'},
+  {s:'Placing flats as .ai with Object Layer Options lets you:',o:['Edit the vector paths in InDesign','Show or hide Illustrator layers such as stitch lines','Add bleed','Convert them to tables'],a:1,e:'Toggle Illustrator layers without editing the source.'}
+ ],
+ exam:{sec:'Section B (tables, table and cell styles, contents of a tech pack) and Section C (plan a tech pack template).',
+  chips:['Tech pack contents','Create and convert tables','Header rows','Table and cell styles','Linked Excel BOM','Data Merge'],
+  tip:'When planning a tech pack, list the pages first (cover, flats, construction, POM, BOM, colourways, labels) and then name the InDesign feature for each. Examiners look for the connection between textile content and software tool.'},
+ notes:[
+  ['Explain how you would build a tech pack template in InDesign. Include the role of tables and styles.','10',`
+   <p><b>Set-up:</b> landscape A4, non-facing pages, saved as .indt. A parent page carries a header block (style number, season, version, date) using text variables and an automatic page number.</p>
+   <p><b>Flats page:</b> front and back frames with an object style (thin stroke, Fit Content Proportionally); flats placed from Illustrator as .ai so they stay vector; Object Layer Options toggles stitch and measurement layers.</p>
+   <p><b>Construction details:</b> numbered callouts built with an object style and a character style for the number.</p>
+   <p><b>Tables:</b> POM and BOM built with paragraph styles for text, cell styles for header and body cells, and a table style that assigns them and adds alternating row fills; header rows repeat on continued pages. The BOM can be placed from Excel as a linked table.</p>
+   <p><b>Colourways:</b> swatches named with TCX codes, shown as chips.</p>
+   <p><b>Benefit:</b> every new style starts consistent, and one style edit updates every page.</p>`],
+  ['Differentiate between table styles and cell styles, and explain why they matter for tech packs.','10',`
+   <p><b>Cell style:</b> formatting for individual cells: insets, fill, strokes on cell edges, diagonal lines, vertical alignment and the paragraph style of the text inside. Examples: POM Header, POM Body, Tolerance (in red).</p>
+   <p><b>Table style:</b> formatting for the whole table: outer border, row and column strokes, alternating fills, space before and after, and which cell style applies to header rows, footer rows, body rows and the left and right columns.</p>
+   <p><b>Precedence:</b> a cell style applied directly overrides one assigned by the table style; local formatting overrides both.</p>
+   <p><b>Why it matters:</b> a tech pack contains many similar tables. Styles keep them identical, make them fast to build and allow a whole set to be restyled for a new brand in minutes.</p>`],
+  ['What is Data Merge? Describe how it could generate colourway sheets for a textile range.','10',`
+   <p><b>Data Merge</b> combines a template InDesign page with a data source (CSV or tab-delimited text, UTF-8 or UTF-16). Each row of data produces one record in the merged document.</p>
+   <p><b>Steps:</b></p>
+   <ol>
+    <li>In Excel, create columns: StyleNo, Colourway, TCX, Fabric, @Flat (with the path to each flat image). Save as CSV.</li>
+    <li>Design one colourway sheet in InDesign with frames for each field.</li>
+    <li>Window &gt; Utilities &gt; Data Merge &gt; Select Data Source; drag each field into its frame.</li>
+    <li>Preview, then Create Merged Document; choose one record per page.</li>
+   </ol>
+   <p><b>Result:</b> forty colourway sheets in seconds, all consistent, and regenerated whenever the data changes.</p>`]
+ ],
+ videos:[
+  {id:'wcqHopyyzrk',t:'Learn InDesign table styles in 9 minutes',by:'InDesign tutorial',len:'9 min'},
+  {id:'p7fcjXv8JGE',t:'Create, edit and format tables using styles',by:'Real life example',len:'Tables'},
+  {id:'y_UYUWOYxbk',t:'Creating tables in InDesign',by:'InDesign tutorial',len:'Tables'},
+  {id:'8JU5-E6BrEw',t:'Creating and formatting tables',by:'InDesign tutorial',len:'Tables'},
+  {id:'R4iuYNdMC0A',t:'Use Data Merge to place multiple images',by:'CreativePro, David Blatner',len:'Data Merge'},
+  {id:'4vzwh6-eAYU',t:'Data Merge: bulk cards, catalogue and directory',by:'InDesign tutorial',len:'Data Merge'}
+ ],
+ yt:'indesign table styles cell styles tech pack',
+ links:[
+  ['Adobe: Table and cell styles','Define and apply table and cell styles','https://helpx.adobe.com/indesign/desktop/add-tables-and-data/table-and-cell-styles/table-and-cell-styles.html',0],
+  ['Adobe: Create tables','Create, convert and import tables','https://helpx.adobe.com/indesign/using/creating-tables.html',0],
+  ['Adobe: Data Merge','Merge data from CSV into templates','https://helpx.adobe.com/indesign/using/data-merge.html',0],
+  ['Shopify: How to create a tech pack','What a tech pack contains and why','https://www.shopify.com/blog/how-to-create-a-tech-pack',0]
+ ]
+},
+
+/* ---------- 7. WORKFLOW AND EXPORT FOR PRINT ---------- */
+{
+ id:'export', name:'Workflow & Export', short:'Export', accent:'var(--plum)', tag:'Sessions 9 and 10', tag2:'Unit 2',
+ intro:'Professional delivery: Book files, shared libraries, packaging, versioning and PDF review for team work, then Preflight, PDF/X, marks and bleed, Package and accessibility. This is what printers and employers actually check.',
+ widget:'export',
+ learn:`
+  <div class="sub"><span class="dot"></span>Collaborative workflow</div>
+  <ul>
+    <li><span class="kw">Book files (.indb)</span>: <span class="path">File &gt; New &gt; Book</span> groups several documents (one per project or team member). Page numbering runs on, and the <span class="kw">style source</span> document can <span class="kw">synchronise</span> styles and swatches to all the others.</li>
+    <li><span class="kw">CC Libraries</span> shared with the team hold the agreed palette, logo and type styles.</li>
+    <li><span class="kw">File naming and versions</span>: e.g. <span class="path">SS27_Portfolio_AnyaK_v03.indd</span>. Never "final_final2".</li>
+    <li><span class="kw">Share for Review</span> sends a web link where reviewers comment on pages; comments appear in InDesign. PDF review with Acrobat comments also works.</li>
+    <li><span class="kw">Package</span> before handing a file to someone else (below).</li>
+  </ul>
+  <div class="def"><b>Industry digital presence:</b> textile designers show work on Behance, Instagram, personal sites and brand platforms. A well-structured InDesign file can feed all of them: print PDF, interactive PDF, Publish Online link and exported JPEG spreads for social media.</div>
+
+  <div class="sub"><span class="dot"></span>Preflight</div>
+  <ul>
+    <li>The green or red dot at the bottom of the window is <span class="kw">live Preflight</span>. <span class="path">Window &gt; Output &gt; Preflight</span> lists errors and jumps to each one.</li>
+    <li>The Basic profile checks missing links and fonts and overset text. <span class="kw">Define your own profile</span> to also flag low effective PPI, RGB images in a print job or missing bleed.</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Export: print PDF</div>
+  <ul>
+    <li><span class="path">File &gt; Export &gt; Adobe PDF (Print)</span> (<span class="kbd">Ctrl+E</span>).</li>
+    <li>Preset <span class="kw">PDF/X-4</span>: the modern print standard. It keeps transparency live and supports colour management. <span class="kw">PDF/X-1a</span> is older: it flattens transparency and allows only CMYK and spot colour. Ask the printer which they want.</li>
+    <li>Export <span class="kw">Pages</span> rather than Spreads for most printers.</li>
+    <li><span class="kw">Marks and Bleeds</span>: crop marks on, Use Document Bleed Settings on.</li>
+    <li>Compression: images at about 300 ppi for print.</li>
+    <li>Save the settings as a <span class="kw">PDF preset</span> for one-click export next time.</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Package</div>
+  <p><span class="path">File &gt; Package</span> collects a copy of the .indd, all linked images (Links folder), the fonts (Document fonts folder, where licences allow), an IDML and optionally a PDF into one folder. Send this folder, zipped, to a printer or teammate so nothing is missing.</p>
+
+  <div class="sub"><span class="dot"></span>Accessibility</div>
+  <ul>
+    <li><span class="kw">Alt text</span>: <span class="path">Object &gt; Object Export Options &gt; Alt Text</span>. Describe the textile, e.g. "Indigo shibori cotton with white circular resist pattern".</li>
+    <li><span class="kw">Reading order</span>: drag content into the <span class="kw">Articles</span> panel in the order a screen reader should follow.</li>
+    <li><span class="kw">Tagged PDF</span> and Use Structure for Tab Order in the PDF export settings.</li>
+    <li>Set the document title in <span class="path">File &gt; File Info</span> and choose Display Title: Document Title on export.</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Pre-export checklist</div>
+  <div class="tblw"><table class="ref">
+    <tr><th>Check</th><th>Where</th></tr>
+    <tr><td>Preflight shows no errors</td><td>Window &gt; Output &gt; Preflight</td></tr>
+    <tr><td>No missing or modified links; effective PPI above target</td><td>Links panel</td></tr>
+    <tr><td>No missing fonts</td><td>Type &gt; Find/Replace Font</td></tr>
+    <tr><td>No overset text</td><td>Preflight, red plus on frames</td></tr>
+    <tr><td>Bleed reached by every edge image</td><td>Preview mode, Bleed mode</td></tr>
+    <tr><td>All text uses styles</td><td>Paragraph and Character Styles panels</td></tr>
+    <tr><td>Alt text and reading order set</td><td>Object Export Options, Articles panel</td></tr>
+  </table></div>
+ `,
+ cards:[
+  ['Book file (.indb)','Groups several InDesign documents with continuous numbering.'],
+  ['Style source','Book document whose styles and swatches are synced to others.'],
+  ['Synchronise','Copies styles and swatches from the style source across a book.'],
+  ['Share for Review','Web link where reviewers comment on InDesign pages.'],
+  ['Live Preflight','Constant error check; green or red dot in the status bar.'],
+  ['Preflight profile','Custom rules, e.g. flag images under 250 ppi.'],
+  ['PDF/X-4','Modern print PDF standard; keeps live transparency.'],
+  ['PDF/X-1a','Older print standard; flattens transparency, CMYK and spot only.'],
+  ['Crop marks','Lines showing the printer where to trim.'],
+  ['PDF preset','Saved export settings for one-click export.'],
+  ['Package','Collects .indd, links, fonts, IDML and PDF into one folder.'],
+  ['Alt text','Text description of an image for screen readers.'],
+  ['Articles panel','Sets the reading order for accessible export.'],
+  ['Tagged PDF','PDF with structure tags so assistive technology can read it.']
+ ],
+ quiz:[
+  {s:'Which PDF standard keeps transparency live and is recommended for modern print workflows?',o:['PDF/X-1a','PDF/X-4','Smallest File Size','Interactive PDF'],a:1,e:'PDF/X-4 keeps live transparency and colour management.'},
+  {s:'File > Package is used to:',o:['Compress images for the web','Collect the document, links, fonts and IDML into one folder','Add bleed','Create a Book file'],a:1,e:'Package gathers everything needed to open or print the job elsewhere.'},
+  {s:'Live Preflight shows a red dot. What should you do first?',o:['Export anyway','Open the Preflight panel to see and fix each error','Delete all images','Turn Preflight off'],a:1,e:'The Preflight panel lists errors with links to each problem.'},
+  {s:'In a Book file, styles are made consistent across documents by:',o:['Synchronising from the style source','Copying text','Using layers','Exporting EPUB'],a:0,e:'Synchronise copies styles and swatches from the style source.'},
+  {s:'Where do you add alt text to an image?',o:['Object > Object Export Options','Type > Glyphs','Layout > Create Guides','Window > Layers'],a:0,e:'Object Export Options has an Alt Text tab.'},
+  {s:'The Articles panel controls:',o:['Page numbers','Reading order for accessibility and EPUB','Bleed','Swatches'],a:1,e:'Articles define the order content is read and exported.'},
+  {s:'Crop marks in a print PDF show:',o:['Where the printer should trim','Where text should go','Image resolution','The slug'],a:0,e:'Crop marks indicate the trim line.'},
+  {s:'A good file name for version 3 of a portfolio is:',o:['final_final2.indd','SS27_Portfolio_Name_v03.indd','new.indd','portfolio copy.indd'],a:1,e:'Clear, structured names with version numbers avoid confusion.'},
+  {s:'PDF/X-1a differs from PDF/X-4 because it:',o:['Keeps live transparency','Flattens transparency and allows only CMYK and spot colours','Supports video','Is only for EPUB'],a:1,e:'X-1a is an older, stricter standard.'},
+  {s:'A custom Preflight profile can warn you about:',o:['Images below a set effective PPI','The weather','Hyperlink colours only','Page transitions'],a:0,e:'Profiles can flag low resolution, RGB images, missing bleed and more.'}
+ ],
+ exam:{sec:'Very likely in Section B (Preflight, Package, PDF/X) and the finishing steps of every Section C answer.',
+  chips:['Book files and synchronising','Preflight and profiles','PDF/X-4 vs PDF/X-1a','Marks and bleeds','Package','Alt text, Articles, tagged PDF'],
+  tip:'End every print-related Section C answer with the same finishing line: "Run Preflight, check effective PPI in Links, export PDF/X-4 with crop marks and 3 mm bleed, then Package for the printer."'},
+ notes:[
+  ['Describe the steps to prepare an InDesign document for professional printing.','10',`
+   <ol>
+    <li><b>Check set-up:</b> correct trim size, 3 mm bleed, margins, CMYK swatches.</li>
+    <li><b>Images:</b> Links panel shows no missing or modified links; effective PPI near 300; images reach the bleed line.</li>
+    <li><b>Fonts and text:</b> no missing fonts, no overset text, all text styled.</li>
+    <li><b>Preflight:</b> run a custom profile and fix every error.</li>
+    <li><b>Export:</b> File &gt; Export &gt; Adobe PDF (Print), preset PDF/X-4 (or what the printer requests), Pages not spreads, crop marks on, Use Document Bleed Settings, images about 300 ppi; save as a preset.</li>
+    <li><b>Package:</b> File &gt; Package to collect .indd, Links, Document fonts, IDML and PDF for handover.</li>
+    <li><b>Proof:</b> open the PDF in Acrobat, check Output Preview, and request a hard proof for colour-critical textile work.</li>
+   </ol>`],
+  ['Compare PDF/X-1a and PDF/X-4, and explain Print PDF versus Interactive PDF.','10',`
+   <p><b>PDF/X-1a:</b> older ISO print standard; flattens transparency; allows only CMYK and spot colours; fonts embedded; very predictable on old press workflows.</p>
+   <p><b>PDF/X-4:</b> newer standard; keeps transparency live; supports ICC colour management and layers; better quality for effects such as drop shadows and blend modes. Recommended for modern printers.</p>
+   <p><b>Print PDF</b> (Adobe PDF (Print)): for presses and proofs; CMYK, high resolution, marks and bleed; no buttons or media.</p>
+   <p><b>Interactive PDF</b> (Adobe PDF (Interactive)): for screens; RGB, about 144 ppi, keeps hyperlinks, buttons, forms and page transitions; no printer marks.</p>
+   <p><b>Choice:</b> the same InDesign file can produce both; choose by where the reader will meet the work.</p>`],
+  ['Explain how a team of students could collaborate on one portfolio publication in InDesign.','10',`
+   <p>InDesign does not allow live multi-user editing of one .indd, so the workflow is structured:</p>
+   <ul>
+    <li><b>Book file:</b> each student owns one .indd chapter; the Book (.indb) combines them with continuous numbering and a single TOC.</li>
+    <li><b>Style source:</b> one document holds the master styles and swatches; Synchronise pushes them to all chapters.</li>
+    <li><b>Shared CC Library:</b> palette, logo, type styles and graphics available to everyone.</li>
+    <li><b>Naming and versions:</b> agreed file names and version numbers; one person merges.</li>
+    <li><b>Review:</b> Share for Review links or PDF comments collect tutor feedback.</li>
+    <li><b>Handover:</b> each chapter is Packaged so links and fonts travel with it.</li>
+   </ul>`]
+ ],
+ videos:[
+  {id:'U4RgWL_LlsE',t:'InDesign preflighting for print',by:'Print-ready PDF',len:'Preflight'},
+  {id:'HBaAKtnCE_8',t:'Preflight, package and export',by:'InDesign tutorial',len:'Package'},
+  {id:'wnCGjH77sPc',t:'Export a print-ready PDF the right way',by:'Print tutorial',len:'PDF'},
+  {id:'R8muZIDSVu8',t:'Prepare for print in InDesign, Illustrator and Photoshop',by:'Print tutorial',len:'Print'},
+  {id:'Ibjx89RNMwc',t:'Advanced book creation and synchronising styles',by:'Workshop recording',len:'Book files'}
+ ],
+ yt:'indesign preflight package pdf x-4 export',
+ links:[
+  ['Adobe Learn: Checklist before printing','Preflight and what to check before export','https://www.adobe.com/learn/indesign/web/document-checklist-for-print-share',1],
+  ['Adobe Learn: PDF export settings','Print PDF options explained','https://www.adobe.com/learn/indesign/web/export-settings-pdf-and-print',1],
+  ['Adobe: Preflight files before handoff','Profiles, the Preflight panel and Package','https://helpx.adobe.com/indesign/using/preflighting-files-handoff.html',0],
+  ['Adobe: Create book files','Books, style source and synchronising','https://helpx.adobe.com/indesign/using/create-book-files.html',0],
+  ['Adobe: Accessible PDFs from InDesign','Alt text, reading order, tagged PDF','https://helpx.adobe.com/indesign/using/creating-accessible-pdfs.html',0]
+ ]
+},
+
+/* ---------- 8. INTERACTIVE AND E-PUBLISHING ---------- */
+{
+ id:'interactive', name:'Interactive & EPUB', short:'Interactive', accent:'var(--rust)', tag:'Session 11', tag2:'Unit 3',
+ intro:'Turning the portfolio into an interactive catalogue: hyperlinks, cross-references, buttons, object states, animation and media, then publishing as an interactive PDF, a fixed-layout or reflowable EPUB, or a Publish Online web link.',
+ widget:'survive',
+ learn:`
+  <div class="sub"><span class="dot"></span>The interactive panels</div>
+  <p>All are under <span class="path">Window &gt; Interactive</span>.</p>
+  <div class="tblw"><table class="ref">
+    <tr><th>Panel</th><th>What it adds</th><th>Textile catalogue use</th></tr>
+    <tr><td><b>Hyperlinks</b></td><td>Links to URLs, email, pages or text anchors</td><td>Link fabric names to the supplier site; "back to contents"</td></tr>
+    <tr><td><b>Cross-References</b></td><td>Automatic "see page 12" text that updates</td><td>"See construction details, page 9"</td></tr>
+    <tr><td><b>Buttons and Forms</b></td><td>Clickable objects with actions; form fields</td><td>Next and previous page buttons; an enquiry form</td></tr>
+    <tr><td><b>Object States</b></td><td>Several versions of one object (multi-state object)</td><td>Click a swatch to change the garment colourway</td></tr>
+    <tr><td><b>Animation</b> and <b>Timing</b></td><td>Motion presets and their order</td><td>Fabric swatches fly in on the page</td></tr>
+    <tr><td><b>Media</b></td><td>Video (MP4, H.264) and audio (MP3) with a poster frame</td><td>A runway clip or a drape video</td></tr>
+    <tr><td><b>Page Transitions</b></td><td>Effects when turning pages</td><td>Gentle page turn in a full-screen PDF</td></tr>
+  </table></div>
+  <p>Preview with <span class="path">Window &gt; Interactive &gt; EPUB Interactivity Preview</span>. Most interactivity does not work on the InDesign page itself.</p>
+
+  <div class="sub"><span class="dot"></span>The four digital outputs</div>
+  <div class="cmp">
+   <div class="box"><h5>Interactive PDF</h5><ul><li>File &gt; Export &gt; Adobe PDF (Interactive)</li><li>Keeps hyperlinks, buttons, forms, page transitions, bookmarks</li><li>Animation and object states do not carry over reliably</li><li>Test in Acrobat or Acrobat Reader, not a browser</li></ul></div>
+   <div class="box"><h5>Publish Online</h5><ul><li>File &gt; Publish Online; needs a signed-in Adobe ID</li><li>Shareable web link; keeps almost all interactivity, including animation, states and video</li><li>Viewers need only a browser</li><li>Update the same link from the Publish Online Dashboard</li></ul></div>
+   <div class="box"><h5>Fixed-Layout EPUB</h5><ul><li>File &gt; Export &gt; EPUB (Fixed Layout)</li><li>Every page looks exactly like the InDesign page</li><li>Keeps animation, states, buttons and media in EPUB 3 readers</li><li>Best for lookbooks, picture books, portfolios</li></ul></div>
+   <div class="box"><h5>Reflowable EPUB</h5><ul><li>File &gt; Export &gt; EPUB (Reflowable)</li><li>Text reflows; reader chooses font size</li><li>Built from styles: paragraph styles become HTML tags and CSS</li><li>Best for text-led documents: reports, essays, books</li></ul></div>
+  </div>
+
+  <div class="sub"><span class="dot"></span>Preparing for reflowable EPUB</div>
+  <ul>
+    <li>Every paragraph style has an <span class="kw">Export Tag</span> (h1, h2, p) in Style Options.</li>
+    <li>Images are <span class="kw">anchored</span> in the text so they flow with it.</li>
+    <li>Reading order is set in the <span class="kw">Articles</span> panel; alt text is added to every image.</li>
+    <li>A <span class="kw">Table of Contents style</span> creates the EPUB navigation.</li>
+    <li>Export settings: EPUB 3.0, cover from the first page, images about 150 ppi, metadata (title, creator).</li>
+  </ul>
+
+  <div class="sub"><span class="dot"></span>Test where readers will be</div>
+  <ul>
+    <li><b>PDF:</b> Adobe Acrobat Reader on desktop and phone.</li>
+    <li><b>EPUB:</b> Adobe Digital Editions, Apple Books, Thorium Reader. Validate with EPUBCheck.</li>
+    <li><b>Publish Online:</b> a desktop browser and a phone; check every link, animation timing and video.</li>
+  </ul>
+  <div class="def tex"><b>Choosing the format for a textile portfolio:</b> design-led, image-heavy work with motion suits Publish Online or Fixed-Layout EPUB. A written research report suits Reflowable EPUB. A document to email to a tutor or employer suits Interactive PDF.</div>
+ `,
+ cards:[
+  ['Hyperlink','Clickable link to a URL, email, page or text anchor.'],
+  ['Text anchor','A named destination inside the document for links.'],
+  ['Cross-reference','Auto text like "see page 12" that updates.'],
+  ['Button','Object that runs an action, e.g. go to next page.'],
+  ['Multi-state object','One object with several states, e.g. colourways.'],
+  ['Poster frame','Still image shown before a video plays.'],
+  ['EPUB Interactivity Preview','Panel to preview interactivity inside InDesign.'],
+  ['Interactive PDF','Screen PDF with links, buttons, forms, transitions.'],
+  ['Publish Online','Shareable web link keeping almost all interactivity.'],
+  ['Fixed-Layout EPUB','EPUB where pages look exactly like the layout.'],
+  ['Reflowable EPUB','EPUB where text reflows and the reader sets size.'],
+  ['Export Tag','Maps a paragraph style to an HTML tag (h1, p).'],
+  ['Anchored object','Image tied to a text position so it flows with text.'],
+  ['EPUBCheck','Standard validator that stores use for EPUB files.']
+ ],
+ quiz:[
+  {s:'Which output keeps animation, object states and video and needs only a browser?',o:['Print PDF','Interactive PDF','Publish Online','PDF/X-4'],a:2,e:'Publish Online keeps almost all interactivity as a web link.'},
+  {s:'Clicking a swatch to change a garment colourway is built with:',o:['Cross-references','Multi-state object and a button','Text wrap','Data Merge'],a:1,e:'A button triggers Go To State on a multi-state object.'},
+  {s:'A text-led research report that readers will read on phones should be exported as:',o:['Fixed-Layout EPUB','Reflowable EPUB','PDF/X-1a','JPEG'],a:1,e:'Reflowable EPUB lets text resize and reflow.'},
+  {s:'Where do you preview buttons and animations inside InDesign?',o:['Preflight panel','EPUB Interactivity Preview','Story Editor','Pages panel'],a:1,e:'Window > Interactive > EPUB Interactivity Preview.'},
+  {s:'In a reflowable EPUB, paragraph styles become:',o:['Images','HTML tags and CSS','Buttons','Page transitions'],a:1,e:'Export Tags map styles to HTML; style definitions become CSS.'},
+  {s:'Interactive PDFs should be tested in:',o:['Any web browser','Adobe Acrobat or Acrobat Reader','Photoshop','Excel'],a:1,e:'Browsers ignore most PDF interactivity.'},
+  {s:'"See page 12" text that updates when pages move is a:',o:['Hyperlink','Cross-reference','Text variable','Bookmark'],a:1,e:'Cross-references update automatically.'},
+  {s:'Which video format is recommended for InDesign interactive media?',o:['MP4 (H.264)','AVI','SWF','MOV only'],a:0,e:'MP4 with H.264 is the supported standard; audio as MP3.'},
+  {s:'The standard validator used by e-book stores is:',o:['Preflight','EPUBCheck','Ace by DAISY','Acrobat Distiller'],a:1,e:'EPUBCheck validates EPUB files; Ace checks accessibility.'},
+  {s:'A lookbook where every page must look exactly like the design, with animation, should be:',o:['Reflowable EPUB','Fixed-Layout EPUB','Print PDF','Plain text'],a:1,e:'Fixed layout preserves design and interactivity.'},
+  {s:'You need to update a document already shared with Publish Online. You should:',o:['Send a new link each time','Publish again and choose to update the existing document','Delete your Adobe ID','Export EPUB'],a:1,e:'Updating keeps the same link.'}
+ ],
+ exam:{sec:'Section B (compare outputs, explain interactive features) and Section C (plan an interactive catalogue or digital portfolio).',
+  chips:['Hyperlinks and cross-references','Buttons and object states','Media and animation','Interactive PDF vs Publish Online','Fixed vs reflowable EPUB','Testing and validation'],
+  tip:'Use a comparison table in Section B answers on outputs: rows for each format, columns for what survives, best use and how to test. A clear table can earn full marks quickly.'},
+ notes:[
+  ['Compare Interactive PDF, Publish Online, Fixed-Layout EPUB and Reflowable EPUB for a textile portfolio.','10',`
+   <div class="tblw"><table class="ref">
+    <tr><th>Output</th><th>Keeps</th><th>Best for</th><th>Test in</th></tr>
+    <tr><td><b>Interactive PDF</b></td><td>Links, buttons, forms, page transitions, bookmarks</td><td>Emailing a portfolio to a tutor or employer</td><td>Acrobat Reader</td></tr>
+    <tr><td><b>Publish Online</b></td><td>Nearly everything incl. animation, states, video</td><td>Sharing a link on social media or a CV</td><td>Desktop and phone browser</td></tr>
+    <tr><td><b>Fixed-Layout EPUB</b></td><td>Exact layout plus animation, states, media</td><td>Lookbooks and picture-led catalogues</td><td>Apple Books, Adobe Digital Editions</td></tr>
+    <tr><td><b>Reflowable EPUB</b></td><td>Text, styles as CSS, links; little layout</td><td>Text-led reports and essays</td><td>E-readers; EPUBCheck</td></tr>
+   </table></div>
+   <p><b>Conclusion:</b> choose by content (image-led or text-led) and by where the reader will open it.</p>`],
+  ['Explain how you would create an interactive textile catalogue with hyperlinks, buttons and multi-state objects.','10',`
+   <ol>
+    <li><b>Contents page:</b> text anchors on each section title; hyperlinks from the contents list; a "back to contents" button on the parent page.</li>
+    <li><b>Navigation:</b> next and previous buttons (Buttons and Forms panel, action Go To Next/Previous Page) on the parent page.</li>
+    <li><b>Colourways:</b> place each colourway image, stack and align them, convert to a multi-state object in Object States; make swatch chips into buttons with the action Go To State.</li>
+    <li><b>Links out:</b> hyperlinks from fabric names to supplier pages; cross-references to construction pages.</li>
+    <li><b>Media:</b> an MP4 drape video with a poster frame.</li>
+    <li><b>Preview and export:</b> EPUB Interactivity Preview, then Publish Online (keeps states and video) and an interactive PDF version for email.</li>
+   </ol>`],
+  ['How should an InDesign document be prepared for reflowable EPUB export?','10',`
+   <ul>
+    <li><b>Styles everywhere:</b> all text uses paragraph and character styles, because styles become HTML and CSS.</li>
+    <li><b>Export tags:</b> map styles to h1, h2, p and classes in Style Options &gt; Export Tagging.</li>
+    <li><b>Anchored images:</b> images anchored into the text flow so they stay next to the right paragraph; Object Export Options set size relative to text flow and alt text.</li>
+    <li><b>Reading order:</b> Articles panel order, or Same as Articles Panel in export settings.</li>
+    <li><b>Navigation:</b> a TOC style for a multi-level table of contents.</li>
+    <li><b>Export:</b> EPUB 3.0, cover from first page, images about 150 ppi, metadata (title, creator, publisher).</li>
+    <li><b>Test:</b> open in Adobe Digital Editions or Apple Books; validate with EPUBCheck; check accessibility with Ace by DAISY.</li>
+   </ul>`]
+ ],
+ videos:[
+  {id:'mjHp9LT3wZE',t:'Three interactive features that still work for PDF',by:'InDesign tutorial',len:'Interactive PDF'},
+  {id:'fhUaypqb-cI',t:'Add interactive PDF navigation',by:'InDesign tutorial',len:'Navigation'},
+  {id:'6Uss26yZ1m0',t:'Publish Online and the Dashboard',by:'InDesign tutorial',len:'Publish Online'},
+  {id:'vCpSjo2zmKI',t:'Publish Online',by:'InDesign course, class 52',len:'Publish Online'},
+  {id:'KXLFbBOUZLA',t:'Create a fixed-layout ebook with InDesign',by:'Terry White, Adobe',len:'EPUB'},
+  {id:'SNJRZJ3_CVQ',t:'Create a reflowable ebook (EPUB) from a print file',by:'EPUB tutorial',len:'EPUB'}
+ ],
+ yt:'indesign interactive pdf buttons object states publish online epub',
+ links:[
+  ['Adobe Learn: Add interactivity','Official tutorial series on interactive documents','https://www.adobe.com/learn/indesign/web/create-interactive-document',1],
+  ['Adobe Learn: Interactive PDF','Links and buttons exported as a PDF','https://www.adobe.com/learn/indesign/web/indesign-create-interactive-pdf',1],
+  ['Adobe: Publish Online','Publish, share and update online documents','https://helpx.adobe.com/indesign/using/publish-online.html',0],
+  ['Adobe: Export to EPUB','Fixed layout and reflowable options','https://helpx.adobe.com/indesign/using/export-content-epub-cc.html',0],
+  ['EPUBCheck (W3C)','The standard EPUB validator','https://www.w3.org/publishing/epubcheck/',0]
+ ]
+}
+];
+
+/* ================= ESE EXAM PREP CONTENT ================= */
+const ESE = {
+ sampleB:[
+  'Differentiate between paragraph styles and character styles. Illustrate with examples from a textile portfolio.',
+  'Explain parent pages and describe how automatic page numbering is set up in InDesign.',
+  'What is effective resolution? Calculate the effective PPI of a 300 ppi image scaled to 150% and comment on its suitability for print.',
+  'Describe the contents of a garment tech pack and name the InDesign feature you would use for each part.',
+  'Compare PDF/X-1a and PDF/X-4. Which would you choose for a portfolio with drop shadows, and why?',
+  'Explain the role of Preflight and Package in preparing a file for a printer.',
+  'Compare Fixed-Layout EPUB and Reflowable EPUB with suitable textile examples.',
+  'Discuss the advantages and limitations of generative AI imagery in textile design documents.'
+ ],
+ sampleC:[
+  'Plan the production of a 16-page textile design portfolio in InDesign, from document setup to a print-ready PDF. Justify your decisions.',
+  'Design a reusable tech pack template for a woven shirt. Explain the page structure, tables, styles and colour referencing you would use.',
+  'A brand wants its seasonal lookbook as both a printed booklet and an interactive online catalogue. Describe your complete workflow for both outputs from one InDesign file.',
+  'Your team of four must produce one combined class portfolio. Propose a collaborative InDesign workflow and explain how you would maintain consistency and quality.'
+ ]
+};
+
+/* ================= ICONS + ART ================= */
+const I=(p,f)=>`<svg viewBox="0 0 24 24" fill="${f?'currentColor':'none'}" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+const ICONS={
+ star:I('<polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 16.5 5.5 21 7.5 13.5 2 9 9 9"/>'),
+ pencil:I('<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/>'),
+ cards:I('<rect x="3" y="4" width="13" height="16" rx="2"/><path d="M8 4h11a2 2 0 0 1 2 2v12"/>'),
+ check:I('<path d="M4 12l5 5L20 6"/>'),
+ play:I('<polygon points="6 4 20 12 6 20 6 4"/>',true),
+ globe:I('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>'),
+ book:I('<path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2Z"/><path d="M8 7h7M8 11h7"/>'),
+ tool:I('<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.6-.6-2.5Z"/>'),
+ clock:I('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>')
+};
+const ART={
+ setup:`<svg viewBox="0 0 200 150"><rect x="30" y="12" width="110" height="128" fill="none" stroke="var(--madder)" stroke-dasharray="4 3"/><rect x="36" y="18" width="98" height="116" fill="var(--card2)" stroke="var(--ink)"/><rect x="46" y="28" width="78" height="96" fill="none" stroke="var(--plum)" stroke-width="1.2"/><path d="M72 28v96M98 28v96" stroke="var(--teal)" stroke-width="1"/><rect x="46" y="28" width="78" height="40" fill="var(--indigo)" opacity=".8"/><text x="150" y="30" font-family="JetBrains Mono,monospace" font-size="9" fill="var(--madder)">bleed</text><text x="150" y="58" font-family="JetBrains Mono,monospace" font-size="9" fill="var(--ink)">trim</text><text x="150" y="86" font-family="JetBrains Mono,monospace" font-size="9" fill="var(--plum)">margin</text><text x="150" y="114" font-family="JetBrains Mono,monospace" font-size="9" fill="var(--teal)">column</text></svg>`,
+ text:`<svg viewBox="0 0 200 150"><rect x="14" y="16" width="78" height="118" rx="4" fill="var(--card2)" stroke="var(--line2)"/><rect x="108" y="16" width="78" height="118" rx="4" fill="var(--card2)" stroke="var(--line2)"/><text x="22" y="46" font-family="Fraunces,serif" font-weight="800" font-size="24" fill="var(--madder)">Aa</text>${[56,64,72,80,88,96,104,112,120].map(y=>`<rect x="22" y="${y}" width="${y>110?40:62}" height="3" rx="1.5" fill="var(--mut)" opacity=".6"/>`).join('')}${[28,36,44,52,60,68,76,84,92].map(y=>`<rect x="116" y="${y}" width="62" height="3" rx="1.5" fill="var(--mut)" opacity=".6"/>`).join('')}<rect x="86" y="124" width="12" height="12" fill="var(--card)" stroke="var(--madder)"/><path d="M92 126v8M88 130h8" stroke="var(--madder)" stroke-width="1.6"/><path d="M98 130 C 104 130 102 22 110 22" fill="none" stroke="var(--indigo)" stroke-width="1.6" stroke-dasharray="3 3"/></svg>`,
+ colour:`<svg viewBox="0 0 200 150">${['#1e3f8a','#c2412d','#c98a12','#3a8556','#c92f68'].map((c,i)=>`<g transform="translate(${16+i*36},${30+(i%2)*14}) rotate(${-8+i*4})"><rect width="32" height="64" rx="3" fill="var(--card)" stroke="var(--line2)"/><rect x="3" y="3" width="26" height="40" rx="2" fill="${c}"/><rect x="5" y="48" width="20" height="3" fill="var(--mut)"/><rect x="5" y="54" width="14" height="3" fill="var(--mut)" opacity=".6"/></g>`).join('')}<text x="100" y="138" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="var(--mut)">19-4052 TCX</text></svg>`,
+ grids:`<svg viewBox="0 0 200 150"><rect x="14" y="18" width="84" height="114" fill="var(--card2)" stroke="var(--ink)"/><rect x="102" y="18" width="84" height="114" fill="var(--card2)" stroke="var(--ink)"/>${[0,1,2].map(r=>[0,1].map(c=>`<rect x="${22+c*36}" y="${26+r*34}" width="32" height="30" fill="var(--leaf)" opacity="${.25+(r+c)%3*.25}"/>`).join('')).join('')}<rect x="110" y="26" width="68" height="64" fill="var(--leaf)" opacity=".7"/><rect x="110" y="94" width="32" height="30" fill="var(--leaf)" opacity=".35"/><rect x="146" y="94" width="32" height="30" fill="var(--leaf)" opacity=".5"/><text x="56" y="144" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="var(--mut)">A-Grid 2</text><text x="144" y="144" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="var(--mut)">3</text></svg>`,
+ mood:`<svg viewBox="0 0 200 150"><rect x="10" y="10" width="180" height="130" rx="6" fill="var(--card2)" stroke="var(--line2)"/><rect x="18" y="18" width="70" height="60" fill="var(--rani)" opacity=".8"/><rect x="92" y="18" width="44" height="40" fill="var(--turmeric)" opacity=".8"/><rect x="140" y="18" width="42" height="60" fill="var(--indigo)" opacity=".75"/><rect x="92" y="62" width="44" height="40" fill="var(--teal)" opacity=".7"/><rect x="18" y="82" width="70" height="20" fill="var(--card)" stroke="var(--line2)"/><text x="24" y="96" font-family="Fraunces,serif" font-style="italic" font-weight="700" font-size="11" fill="var(--ink)">monsoon</text>${['var(--rani)','var(--turmeric)','var(--indigo)','var(--teal)','var(--madder)'].map((c,i)=>`<circle cx="${28+i*20}" cy="122" r="8" fill="${c}"/>`).join('')}<path d="M140 84h42v48h-42z" fill="none" stroke="var(--mut)"/><path d="M140 92h42M140 100h42M140 108h42M140 116h42M140 124h42" stroke="var(--mut)" opacity=".4"/></svg>`,
+ tech:`<svg viewBox="0 0 200 150"><path d="M30 30 L48 20 L58 26 Q66 32 74 26 L84 20 L102 30 L96 50 L86 46 L86 110 L46 110 L46 46 L36 50 Z" fill="var(--card2)" stroke="var(--ink)" stroke-width="1.5"/><path d="M66 30v80" stroke="var(--teal)" stroke-dasharray="3 3"/><circle cx="66" cy="40" r="2" fill="var(--ink)"/><circle cx="66" cy="56" r="2" fill="var(--ink)"/><circle cx="66" cy="72" r="2" fill="var(--ink)"/><path d="M46 80H86" stroke="var(--madder)"/><text x="64" y="125" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="var(--madder)">A 52 cm</text><rect x="112" y="22" width="76" height="108" fill="var(--card)" stroke="var(--line2)"/><rect x="112" y="22" width="76" height="14" fill="var(--teal)"/>${[0,1,2,3,4,5].map(i=>`<rect x="112" y="${36+i*15.6}" width="76" height="15.6" fill="${i%2?'var(--card2)':'var(--card)'}" stroke="var(--line)"/>`).join('')}<path d="M136 22v108M162 22v108" stroke="var(--line2)"/></svg>`,
+ export:`<svg viewBox="0 0 200 150"><rect x="16" y="26" width="64" height="88" rx="3" fill="var(--card2)" stroke="var(--ink)"/><path d="M10 34h6M10 106h6M80 34h6M80 106h6M24 20v6M72 20v6M24 114v6M72 114v6" stroke="var(--ink)"/><rect x="24" y="34" width="48" height="40" fill="var(--plum)" opacity=".7"/><text x="48" y="96" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="var(--ink)">PDF/X-4</text><path d="M92 70h26" stroke="var(--plum)" stroke-width="2"/><path d="M114 64l6 6-6 6" fill="none" stroke="var(--plum)" stroke-width="2"/><path d="M126 46h44l8 10v50h-52z" fill="var(--card)" stroke="var(--ink)"/><path d="M126 46l10 -10h44v62" fill="none" stroke="var(--line2)"/><text x="152" y="80" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="var(--mut)">Links</text><text x="152" y="92" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="var(--mut)">Fonts</text><circle cx="40" cy="134" r="5" fill="var(--leaf)"/><text x="50" y="137" font-family="JetBrains Mono,monospace" font-size="8" fill="var(--leaf)">No errors</text></svg>`,
+ interactive:`<svg viewBox="0 0 200 150"><rect x="40" y="10" width="78" height="130" rx="12" fill="var(--card2)" stroke="var(--ink)"/><rect x="48" y="24" width="62" height="58" rx="3" fill="var(--rust)" opacity=".75"/><circle cx="58" cy="96" r="7" fill="var(--indigo)"/><circle cx="79" cy="96" r="7" fill="var(--madder)" stroke="var(--ink)" stroke-width="2"/><circle cx="100" cy="96" r="7" fill="var(--leaf)"/><rect x="50" y="112" width="58" height="14" rx="7" fill="var(--ink)"/><text x="79" y="122" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="7" fill="var(--card)">NEXT</text><rect x="128" y="40" width="56" height="70" rx="6" fill="var(--card)" stroke="var(--line2)"/><polygon points="148,62 148,88 168,75" fill="var(--rust)"/><text x="156" y="124" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="var(--mut)">MP4</text></svg>`,
+ exam:`<svg viewBox="0 0 200 150"><rect x="44" y="12" width="112" height="128" rx="8" fill="var(--card2)" stroke="var(--ink)"/><rect x="78" y="6" width="44" height="14" rx="4" fill="var(--turmeric)"/>${[34,62,90].map((y,i)=>`<rect x="58" y="${y}" width="18" height="18" rx="4" fill="var(--card)" stroke="var(--leaf)" stroke-width="2"/><path d="M61 ${y+9} l4 4 8 -9" stroke="var(--leaf)" stroke-width="2.5" fill="none"/><text x="84" y="${y+9}" font-family="JetBrains Mono,monospace" font-size="9" font-weight="700" fill="var(--ink)">Section ${'ABC'[i]}</text><rect x="84" y="${y+12}" width="${50-i*8}" height="4" rx="2" fill="var(--mut)" opacity=".5"/>`).join('')}<text x="100" y="130" text-anchor="middle" font-family="Fraunces,serif" font-weight="800" font-size="14" fill="var(--indigo)">100</text></svg>`
+};
+
+/* ================= WIDGETS ================= */
+const WIDGETS={
+ anatomy:{title:'Try it: document anatomy',lead:'Move the sliders to see how bleed, margins and columns sit on an A4 page. Red dashed = bleed, black = trim, purple = margins, teal = columns.',
+  html:`<div class="tool"><div>
+   <div class="ctl"><label>Bleed <b id="anB">3 mm</b></label><input type="range" id="anBr" min="0" max="6" step="0.5" value="3"></div>
+   <div class="ctl"><label>Margins <b id="anM">15 mm</b></label><input type="range" id="anMr" min="5" max="30" value="15"></div>
+   <div class="ctl"><label>Columns <b id="anC">3</b></label><input type="range" id="anCr" min="1" max="4" value="3"></div>
+   <div class="ctl"><label>Gutter <b id="anG">5 mm</b></label><input type="range" id="anGr" min="2" max="10" value="5"></div>
+   <div class="readout" id="anOut"></div></div>
+   <div><svg id="anSvg" viewBox="-20 -20 250 337" style="width:100%;max-width:300px;display:block;margin:auto"></svg></div></div>`,
+  init(){const g=id=>document.getElementById(id);
+   function draw(){const b=+g('anBr').value,m=+g('anMr').value,c=+g('anCr').value,gu=+g('anGr').value,W=210,H=297;
+    g('anB').textContent=b+' mm';g('anM').textContent=m+' mm';g('anC').textContent=c;g('anG').textContent=gu+' mm';
+    const cw=(W-2*m-(c-1)*gu)/c;let cols='';for(let i=0;i<c;i++){const x=m+i*(cw+gu);cols+=`<rect x="${x}" y="${m}" width="${cw}" height="${H-2*m}" fill="var(--teal)" opacity=".12" stroke="var(--teal)" stroke-width=".6"/>`;}
+    g('anSvg').innerHTML=`<rect x="${-b}" y="${-b}" width="${W+2*b}" height="${H+2*b}" fill="var(--indigo)" opacity=".18" stroke="var(--madder)" stroke-dasharray="4 3" stroke-width="1"/><rect x="0" y="0" width="${W}" height="${H}" fill="var(--card)" stroke="var(--ink)" stroke-width="1"/><rect x="${-b}" y="${-b}" width="${W/2+b}" height="${110+b}" fill="var(--indigo)" opacity=".75"/><rect x="${m}" y="${m}" width="${W-2*m}" height="${H-2*m}" fill="none" stroke="var(--plum)" stroke-width="1"/>${cols}`;
+    g('anOut').innerHTML=`Column width: <b>${cw.toFixed(1)} mm</b><br>Image runs off top-left edge: ${b>=3?'<span style="color:var(--leaf)">safe, reaches the bleed</span>':(b>0?'<span style="color:var(--turmeric)">bleed below 3 mm, ask your printer</span>':'<span style="color:var(--madder)">no bleed, white edge risk after trimming</span>')}`;}
+   ['anBr','anMr','anCr','anGr'].forEach(i=>g(i).addEventListener('input',draw));draw();}},
+ styles:{title:'Try it: style hierarchy',lead:'Caption and Spec Text are Based On Body. Change Body and watch them follow. Then add a local override to see the + sign.',
+  html:`<div class="tool"><div>
+   <div class="ctl"><label>Body font</label><select id="stF"><option value="Manrope">Manrope (sans)</option><option value="Fraunces">Fraunces (serif)</option><option value="Georgia">Georgia (serif)</option><option value="JetBrains Mono">JetBrains Mono (mono)</option></select></div>
+   <div class="ctl"><label>Body size <b id="stS">10 pt</b></label><input type="range" id="stSr" min="8" max="14" step="0.5" value="10"></div>
+   <div class="ctl"><label>Leading <b id="stL">14 pt</b></label><input type="range" id="stLr" min="10" max="22" step="0.5" value="14"></div>
+   <button class="mini" type="button" id="stO">Add local override to Caption</button></div>
+   <div class="stylepv" id="stPv"></div></div>`,
+  init(){const g=id=>document.getElementById(id);let ov=false;
+   function draw(){const f=g('stF').value,s=+g('stSr').value,l=+g('stLr').value;g('stS').textContent=s+' pt';g('stL').textContent=l+' pt';const px=v=>(v*1.45).toFixed(1)+'px';
+    g('stPv').innerHTML=`<div style="font-family:Fraunces,serif;font-weight:800;font-size:${px(s+10)};line-height:1.1;color:var(--madder)">Indigo Shibori Story</div><span class="tagline">Heading 1 (based on No Paragraph Style)</span>
+    <div style="font-family:'${f}';font-size:${px(s)};line-height:${px(l)};margin-top:10px">Hand-bound arashi pleats on 60s cotton poplin, dyed in natural indigo. Fabric <b style="color:var(--indigo)">19-4052 TCX</b> anchors the palette.</div><span class="tagline">Body &nbsp;+ character style <i>Pantone Code</i> on the TCX number</span>
+    <div style="font-family:'${f}';font-size:${px(s-1.5)};line-height:${px(l-2)};margin-top:10px;font-style:italic;${ov?'color:var(--madder);font-weight:800':''}">Look 04: drape test, front view</div><span class="tagline">Caption${ov?'<i>+</i> (local override: bold, red)':''} (based on Body: -1.5 pt, italic)</span>
+    <div style="font-family:'${f}';font-size:${px(s-1)};line-height:${px(l-3)};margin-top:10px;letter-spacing:.02em">Seam allowance 1 cm; topstitch 0.6 cm from edge.</div><span class="tagline">Spec Text (based on Body: -1 pt, tracking +20)</span>`;
+    g('stO').textContent=ov?'Clear override (back to style)':'Add local override to Caption';}
+   ['stF','stSr','stLr'].forEach(i=>g(i).addEventListener('input',draw));g('stO').onclick=()=>{ov=!ov;draw();};draw();}},
+ ppi:{title:'Try it: effective PPI calculator',lead:'Enter the image width in pixels and the width of the frame on your page. InDesign works this out for you in the Links panel; here you can see why.',
+  html:`<div class="tool"><div>
+   <div class="ctl"><label>Image width <b id="ppW">3000 px</b></label><input type="range" id="ppWr" min="400" max="8000" step="100" value="3000"></div>
+   <div class="ctl"><label>Frame width on page <b id="ppF">210 mm</b></label><input type="range" id="ppFr" min="20" max="420" step="5" value="210"></div>
+   <div class="readout">Effective PPI = pixels / (frame width in mm / 25.4)</div></div>
+   <div style="text-align:center"><div class="readout">Effective PPI</div><div class="big" id="ppOut">363</div><div id="ppV"></div><div class="readout" id="ppMax"></div></div></div>`,
+  init(){const g=id=>document.getElementById(id);
+   function draw(){const w=+g('ppWr').value,f=+g('ppFr').value;g('ppW').textContent=w+' px';g('ppF').textContent=f+' mm';const e=Math.round(w/(f/25.4));g('ppOut').textContent=e;
+    const v=g('ppV');if(e>=280){v.className='verdict good';v.textContent='Print ready';}else if(e>=144){v.className='verdict mid';v.textContent='Fine for screen, soft in print';}else{v.className='verdict bad';v.textContent='Too low: will look pixelated';}
+    g('ppMax').innerHTML=`Largest sharp print width at 300 ppi: <b>${Math.round(w/300*25.4)} mm</b>`;}
+   ['ppWr','ppFr'].forEach(i=>g(i).addEventListener('input',draw));draw();}},
+ export:{title:'Try it: which export?',lead:'Pick where the work is going. The card shows the menu, the settings that matter and what survives.',
+  html:`<div class="pickrow" id="exPick"></div><div class="pickcard" id="exCard"></div>`,
+  init(){const OPTS=[
+   ['Printer or press','Print PDF','File > Export > Adobe PDF (Print)',[['Preset','PDF/X-4 (or the printer preset)'],['Colour','CMYK, spot inks if specified'],['Images','About 300 ppi'],['Marks','Crop marks, document bleed 3 mm'],['Then','Package for the printer']],'No buttons, links or media. Built for ink on paper.'],
+   ['Email, LMS or screen','Interactive PDF','File > Export > Adobe PDF (Interactive)',[['View','Fit Page, Single Page'],['Colour','RGB'],['Images','About 144 ppi, JPEG High'],['Interactivity','Forms and Media: Include All; Tagged PDF'],['Test in','Acrobat Reader, desktop and phone']],'Keeps links, buttons, forms, transitions. Animation and states are unreliable.'],
+   ['E-reader, text-led','Reflowable EPUB','File > Export > EPUB (Reflowable)',[['Version','EPUB 3.0'],['Order','Same as Articles panel'],['Images','About 150 ppi, size relative to text flow'],['Needs','Export tags on styles, anchored images, alt text'],['Test in','Apple Books, ADE; validate with EPUBCheck']],'Text reflows; reader chooses font size. Little layout control.'],
+   ['Tablet portfolio with motion','Fixed-Layout EPUB','File > Export > EPUB (Fixed Layout)',[['Version','EPUB 3.0'],['Spreads','Spread Control to suit the layout'],['Images','About 150 ppi'],['Cover','Rasterize first page'],['Test in','Apple Books, Adobe Digital Editions']],'Exact layout with animation, states, buttons and media.'],
+   ['Shareable web link','Publish Online','File > Publish Online',[['Needs','Signed-in Adobe ID, internet'],['Options','Title, description, single pages or spreads, allow PDF download'],['Images','High resolution'],['Manage','Publish Online Dashboard; update the same link'],['Test in','Desktop browser and phone']],'Keeps nearly all interactivity; viewers need only a browser.']];
+   const pick=document.getElementById('exPick'),card=document.getElementById('exCard');
+   function show(i){[...pick.children].forEach((b,j)=>b.classList.toggle('on',i===j));const o=OPTS[i];card.innerHTML=`<h5>${o[1]}</h5><div class="readout">${o[2]}</div><dl>${o[3].map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('')}</dl><div class="def" style="margin-bottom:0">${o[4]}</div>`;}
+   OPTS.forEach((o,i)=>{const b=document.createElement('button');b.type='button';b.className='mini';b.textContent=o[0];b.onclick=()=>show(i);pick.appendChild(b);});show(0);}},
+ survive:{title:'Try it: what survives where?',lead:'Tick the features your publication needs. The table ranks the outputs. Green = supported, amber = partly or with care, red = not supported.',
+  html:`<div class="pickrow" id="svPick"></div><div class="tblw"><table class="ref" id="svTbl"></table></div><div class="def" id="svRec"></div>`,
+  init(){const OUT=['Interactive PDF','Publish Online','Fixed EPUB','Reflowable EPUB','Print PDF'];
+   const F=[['Hyperlinks',[2,2,2,2,0]],['Buttons',[2,2,2,0,0]],['Forms',[2,0,0,0,0]],['Page transitions',[2,1,0,0,0]],['Animation',[0,2,2,0,0]],['Object states',[1,2,2,0,0]],['Video and audio',[1,2,2,1,0]],['Text reflows on phones',[0,0,0,2,0]],['Exact layout',[2,2,2,0,2]],['Press quality print',[1,0,0,0,2]],['Works offline as a file',[2,0,2,2,2]]];
+   let sel=new Set([0,1,4]);const pick=document.getElementById('svPick');
+   F.forEach((f,i)=>{const b=document.createElement('button');b.type='button';b.className='mini'+(sel.has(i)?' on':'');b.textContent=f[0];b.onclick=()=>{sel.has(i)?sel.delete(i):sel.add(i);b.classList.toggle('on');draw();};pick.appendChild(b);});
+   const sym=['n','p','y'],txt=['No','Partly','Yes'];
+   function draw(){const rows=[...sel].sort((a,b)=>a-b);
+    let h='<tr><th>Feature</th>'+OUT.map(o=>`<th>${o}</th>`).join('')+'</tr>';
+    rows.forEach(i=>{h+=`<tr><td>${F[i][0]}</td>`+F[i][1].map(v=>`<td class="${sym[v]}">${txt[v]}</td>`).join('')+'</tr>';});
+    const score=OUT.map((o,k)=>({o,s:rows.reduce((t,i)=>t+F[i][1][k],0),miss:rows.filter(i=>F[i][1][k]===0).length}));
+    h+='<tr><th>Score</th>'+score.map(x=>`<th>${x.s}</th>`).join('')+'</tr>';
+    document.getElementById('svTbl').innerHTML=rows.length?h:'<tr><td>Tick at least one feature.</td></tr>';
+    const best=score.filter(x=>x.miss===0).sort((a,b)=>b.s-a.s);
+    document.getElementById('svRec').innerHTML=rows.length?(best.length?`<b>Best fit:</b> ${best[0].o}${best[1]?` (also possible: ${best.slice(1).map(x=>x.o).join(', ')})`:''}.`:'<b>No single output covers all of these.</b> Plan two outputs from the same InDesign file, e.g. a print PDF plus a Publish Online link.'):'';}
+   draw();}}
+};
+
+/* ================= RENDER ================= */
+const pills=document.getElementById('pills'), content=document.getElementById('content');
+const yt=id=>`https://youtu.be/${id}`;
+const nC=DATA.reduce((n,c)=>n+c.cards.length,0), nQ=DATA.reduce((n,c)=>n+c.quiz.length,0),
+      nV=DATA.reduce((n,c)=>n+c.videos.length,0), nL=DATA.reduce((n,c)=>n+c.links.length,0),
+      nN=DATA.reduce((n,c)=>n+c.notes.length,0);
+const TOTAL=nC+nQ+nN+ESE.sampleC.length;
+function anim(el,to){const st=performance.now();(function f(n){const p=Math.min(1,(n-st)/900);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f);})(st);}
+anim(document.getElementById('sC'),nC);anim(document.getElementById('sQ'),nQ);anim(document.getElementById('sV'),nV);anim(document.getElementById('sL'),nL);
+function attr(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');}
+function cssVar(v){const m=/var\((--[\w-]+)\)/.exec(v);return m?getComputedStyle(document.documentElement).getPropertyValue(m[1]).trim():v;}
+
+function addPill(id,label,n,accent){const p=document.createElement('button');p.type='button';p.className='pill';p.dataset.id=id;p.dataset.accent=accent;p.innerHTML=`<span class="n">${n}</span>${label}`;p.onclick=()=>show(id);pills.appendChild(p);}
+DATA.forEach((c,i)=>addPill(c.id,c.short,i+1,c.accent));
+addPill('ese','ESE Exam Prep','E','var(--turmeric)');
+addPill('mock','Mock Test','M','var(--madder)');
+
+DATA.forEach(c=>{
+ const s=document.createElement('section');s.className='cat';s.id='sec-'+c.id;s.style.setProperty('--accent',c.accent);
+ const w=c.widget?WIDGETS[c.widget]:null;
+ s.innerHTML=`
+  <div class="sbanner"><div class="sb-txt"><span class="tag">${c.tag}</span><span class="tag ghost">${c.tag2}</span><h3>${c.name}</h3><p>${c.intro}</p></div><div class="sb-ill" aria-hidden="true">${ART[c.id]}</div></div>
+  <div class="card exam"><h4><span class="ei">${ICONS.star}</span>Exam focus</h4><p class="lead">${c.exam.sec}</p><div class="chips">${c.exam.chips.map(x=>`<span class="chip">${x}</span>`).join('')}</div><div class="def"><b>How to answer:</b> ${c.exam.tip}</div></div>
+  <div class="card accentbar learn"><h4><span class="ei">${ICONS.pencil}</span>Learn</h4>${c.learn}</div>
+  ${w?`<div class="card accentbar"><h4><span class="ei">${ICONS.tool}</span>${w.title}</h4><p class="lead">${w.lead}</p>${w.html}</div>`:''}
+  <div class="card accentbar"><h4><span class="ei">${ICONS.book}</span>Long-answer notes <small>(${c.notes.length}, Section B style)</small></h4><p class="lead">Model structures for 10-mark answers. Read one, close it, then try writing it from memory.</p>
+   ${c.notes.map((n,ni)=>`<details data-id="${c.id}" data-k="n${ni}"><summary>Q${ni+1}. ${n[0]}<span class="marks">[${n[1]} marks]</span></summary><div class="ans">${n[2]}</div></details>`).join('')}</div>
+  <div class="card accentbar"><h4><span class="ei">${ICONS.cards}</span>Flashcards <small>(${c.cards.length})</small></h4><p class="lead">Tap a card to flip it. Say the answer out loud before you flip.</p>
+   <div class="fctools"><button class="mini" type="button" data-flipall="${c.id}">Flip all</button><button class="mini" type="button" data-reset="${c.id}">Reset</button><button class="mini" type="button" data-shuffle="${c.id}">Shuffle</button></div>
+   <div class="fcrow" id="fc-${c.id}">${c.cards.map((cd,ci)=>`<div class="flip" data-id="${c.id}" data-k="c${ci}" tabindex="0" role="button" aria-label="Flashcard: ${attr(cd[0])}"><div class="flipin"><div class="face front">${cd[0]}</div><div class="face back">${cd[1]}</div></div><small>flip</small></div>`).join('')}</div></div>
+  <div class="card accentbar"><h4><span class="ei">${ICONS.check}</span>Quiz yourself <small>(${c.quiz.length})</small></h4><p class="lead">Pick an answer and see why. Mistakes are how it sticks.</p>
+   <div class="fctools"><button class="mini" type="button" data-resetquiz="${c.id}">Try again</button></div>
+   ${c.quiz.map((q,qi)=>`<div class="q" data-id="${c.id}" data-k="q${qi}" data-a="${q.a}"><div class="stem">${qi+1}. ${q.s}</div>${q.o.map((o,oi)=>`<button class="opt" type="button" data-oi="${oi}">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}<div class="fb" data-e="${attr(q.e)}"></div></div>`).join('')}
+   <div class="qscore"></div></div>
+  <div class="card accentbar"><h4><span class="ei">${ICONS.play}</span>Watch: video tutorials</h4><p class="lead">Tap a thumbnail to open the video on YouTube.</p>
+   <div class="vgrid">${c.videos.map(v=>`<a class="vcard" href="${yt(v.id)}" target="_blank" rel="noopener"><span class="thumb" style="background-image:url('https://img.youtube.com/vi/${v.id}/hqdefault.jpg'),linear-gradient(135deg,${cssVar(c.accent)},#1a1c2c)"><span class="play"><span></span></span></span><span class="vmeta"><b>${v.t}</b><span>${v.by} / ${v.len}</span></span></a>`).join('')}</div>
+   <a class="morelink" href="https://www.youtube.com/results?search_query=${encodeURIComponent(c.yt)}" target="_blank" rel="noopener">More videos on this topic on YouTube</a></div>
+  <div class="card accentbar"><h4><span class="ei">${ICONS.globe}</span>Read: Adobe and trusted resources</h4><p class="lead">Official Adobe guides first, then hand-picked extras.</p>
+   <div class="res">${c.links.map(r=>`<a class="reslink" href="${r[2]}" target="_blank" rel="noopener"><span class="ic">${ICONS.globe}</span><span><b>${r[0]}${r[3]?'<span class="badge">Tutorial</span>':''}</b><span>${r[1]}</span></span></a>`).join('')}</div></div>`;
+ content.appendChild(s);
+ if(w)setTimeout(()=>w.init(),0);
+});
+
+/* ----- ESE tab ----- */
+const es=document.createElement('section');es.className='cat';es.id='sec-ese';es.style.setProperty('--accent','var(--turmeric)');
+es.innerHTML=`
+ <div class="sbanner"><div class="sb-txt"><span class="tag">End Semester Exam</span><span class="tag ghost">Theory paper, 3 hours</span><h3>ESE Exam Prep</h3><p>How the paper is built, how to write each type of answer, a timing plan and a full-mark model answer. The paper is written: you explain practical InDesign steps in words, with reasons.</p></div><div class="sb-ill" aria-hidden="true">${ART.exam}</div></div>
+ <div class="card accentbar"><h4><span class="ei">${ICONS.book}</span>The paper at a glance <small>(Max 100, 40% of the course)</small></h4>
+  <div class="paper">
+   <div class="sec" style="--c:var(--indigo)"><h5>Section A</h5><div class="fm">20 questions x 1 mark = 20</div><p>Objective: multiple choice, fill in the blank, true or false. Terms, shortcuts, menus, file types.</p></div>
+   <div class="sec" style="--c:var(--leaf)"><h5>Section B</h5><div class="fm">Attempt 5 of 8 x 10 marks = 50</div><p>Explain, differentiate, describe steps. Term plus process plus reason plus a textile example.</p></div>
+   <div class="sec" style="--c:var(--madder)"><h5>Section C</h5><div class="fm">Attempt 2 of 4 x 15 marks = 30</div><p>Plan or design a complete InDesign job in words: set-up, structure, build, output, justification.</p></div>
+  </div>
+  <div class="sub"><span class="dot"></span>Question words you will see (Bloom's levels)</div>
+  <div class="tblw"><table class="ref">
+   <tr><th>Level</th><th>Verbs</th><th>What the marker wants</th></tr>
+   <tr><td><b>Remember</b></td><td>Define, list, name, state</td><td>The exact term or menu path</td></tr>
+   <tr><td><b>Understand</b></td><td>Explain, describe, differentiate, summarise</td><td>What it is and how it works, in your words</td></tr>
+   <tr><td><b>Apply</b></td><td>Demonstrate, calculate, illustrate, use</td><td>Steps for a given case, a worked calculation</td></tr>
+   <tr><td><b>Analyse</b></td><td>Compare, examine, distinguish</td><td>Side-by-side points, ideally in a table</td></tr>
+   <tr><td><b>Evaluate</b></td><td>Justify, critique, recommend, assess</td><td>A decision with reasons and limitations</td></tr>
+   <tr><td><b>Create</b></td><td>Plan, design, propose, develop</td><td>A complete, ordered workflow (Section C)</td></tr>
+  </table></div></div>
+ <div class="card accentbar"><h4><span class="ei">${ICONS.clock}</span>Timing plan for 3 hours</h4>
+  <div class="tblw"><table class="ref">
+   <tr><th>Part</th><th>Time</th><th>Approach</th></tr>
+   <tr><td><b>Read the whole paper</b></td><td>5 min</td><td>Tick the 5 B and 2 C questions you know best.</td></tr>
+   <tr><td><b>Section A</b></td><td>20 min</td><td>One minute each. Skip and return if stuck.</td></tr>
+   <tr><td><b>Section B</b></td><td>75 min</td><td>15 minutes per answer, about one page each.</td></tr>
+   <tr><td><b>Section C</b></td><td>65 min</td><td>30 minutes per answer: 3 minutes planning, then numbered steps.</td></tr>
+   <tr><td><b>Review</b></td><td>15 min</td><td>Fill gaps, check menu paths and units, number your answers clearly.</td></tr>
+  </table></div></div>
+ <div class="card accentbar learn"><h4><span class="ei">${ICONS.pencil}</span>How to write each answer</h4>
+  <div class="sub"><span class="dot"></span>Section B: the four-part answer (10 marks)</div>
+  <div class="steps"><div class="step"><b>Define.</b> One or two lines naming the feature correctly.</div><div class="step"><b>Explain how.</b> The steps or menu path in order, e.g. Layout &gt; Create Guides.</div><div class="step"><b>Give a textile example.</b> A lookbook, tech pack, swatch card or portfolio.</div><div class="step"><b>Say why it matters.</b> Consistency, accuracy, time saved, print quality.</div></div>
+  <div class="def"><b>Compare questions:</b> use a small table. Rows are features, columns are the two things compared. Markers find your points instantly.</div>
+  <div class="sub"><span class="dot"></span>Section C: the production plan (15 marks)</div>
+  <div class="steps"><div class="step"><b>Brief in one line.</b> What, for whom, how many pages, which outputs.</div><div class="step"><b>Document set-up.</b> Intent, size, facing pages, margins, columns, bleed and slug, units.</div><div class="step"><b>Structure.</b> Parent pages (named), grid, paragraph, character, object, table and cell styles, colour group with TCX codes.</div><div class="step"><b>Build.</b> Placing images and text, frame fitting, tables, interactivity if required.</div><div class="step"><b>Quality checks.</b> Preflight, Links and effective PPI, fonts, overset text, alt text and reading order.</div><div class="step"><b>Output.</b> PDF/X-4 with marks and bleed, Package; or interactive PDF, EPUB, Publish Online with the right settings.</div><div class="step"><b>Justify.</b> Two or three sentences on why these decisions suit the brief.</div></div>
+  <div class="sub"><span class="dot"></span>Common mistakes that lose marks</div>
+  <ul><li>Describing Photoshop or Illustrator steps when the question asks about InDesign.</li><li>Naming a feature without saying what it does or why.</li><li>Forgetting the output step: colour mode, resolution, bleed, format.</li><li>Writing "master page" without knowing it is now called a parent page (both are accepted, but show you know).</li><li>Leaving a question blank. A structured partial answer still earns marks.</li></ul></div>
+ <div class="card accentbar"><h4><span class="ei">${ICONS.star}</span>Full-mark model answer <small>(Section C, 15 marks)</small></h4>
+  <details data-id="ese" data-k="m0" open><summary>Plan the production of a 16-page textile design portfolio in InDesign, from document setup to a print-ready PDF. Justify your decisions.</summary><div class="ans">
+   <p><b>Brief.</b> A 16-page printed portfolio presenting three textile projects (a woven collection, a print story and a tech pack), for internship applications, printed by a local press.</p>
+   <p><b>Set-up.</b> New Document with Print intent, A4 portrait, 16 pages (a multiple of 4 for saddle stitching), facing pages on, margins 15 mm with 18 mm inside, 3 columns with a 5 mm gutter, 3 mm bleed and 10 mm slug. Units in millimetres; High Quality Display so fabric texture can be judged on screen.</p>
+   <p><b>Structure.</b> Parent pages: A-Grid (3 x 4 modular grid from Create Guides, automatic page number, running header from a text variable), B-Bleed (no furniture, for full-bleed fabric images) and C-Opener for each project, based on A. Paragraph styles: Heading 1, Heading 2, Body, Caption and Spec Text, with Caption and Spec Text based on Body. Character styles: Pantone Code and Fabric Name, applied automatically by a GREP style. Object styles: Image Frame (Fill Frame Proportionally, Auto-Fit), Swatch Chip and Callout. A colour group named after the collection with every swatch named by its Pantone TCX code.</p>
+   <p><b>Build.</b> Text placed from Word with Show Import Options and Word styles mapped to mine. Images placed in batches, gridified, and checked in the Links panel for effective PPI near 300. Flats placed as .ai to stay vector; Object Layer Options hides construction layers on the overview page. The tech pack section uses POM and BOM tables built with cell and table styles, with repeating header rows.</p>
+   <p><b>Quality checks.</b> A custom Preflight profile flags missing links and fonts, overset text, images below 250 ppi and RGB images. Every edge image reaches the bleed line. All text uses styles with no local overrides.</p>
+   <p><b>Output.</b> File &gt; Export &gt; Adobe PDF (Print), PDF/X-4, Pages, crop marks, Use Document Bleed Settings, images at 300 ppi; saved as a preset. File &gt; Package collects the .indd, Links, Document fonts, IDML and PDF for the printer. A hard proof is checked against physical TCX swatches.</p>
+   <p><b>Justification.</b> The parent pages and styles keep 16 pages consistent and quick to update; the grid gives a professional rhythm; TCX naming and proofing protect colour accuracy, which matters most in textiles; and Preflight, PDF/X-4 and Package ensure the printer receives a complete, error-free job.</p>
+  </div></details></div>
+ <div class="card accentbar"><h4><span class="ei">${ICONS.cards}</span>Practice questions</h4><p class="lead">Time yourself: 15 minutes for each Section B question and 30 minutes for each Section C question. Model notes for most of these are in the topic tabs.</p>
+  <div class="sub"><span class="dot"></span>Section B (10 marks each)</div><ol>${ESE.sampleB.map(q=>`<li>${q}</li>`).join('')}</ol>
+  <div class="sub"><span class="dot"></span>Section C (15 marks each)</div>
+  ${ESE.sampleC.map((q,i)=>`<details data-id="ese" data-k="c${i}"><summary>C${i+1}. ${q}</summary><div class="ans"><p>Plan your answer with the seven-part structure above: brief, set-up, structure, build, quality checks, output, justification. Useful topic tabs: ${['Setup, Grids, Text, Colour, Export','Tech packs, Text, Colour, Setup','Lookbooks, Export, Interactive','Export (Book files, Package), Setup (CC Libraries), Text (styles)'][i]}.</p></div></details>`).join('')}</div>`;
+content.appendChild(es);
+
+/* ----- Mock test ----- */
+const ms=document.createElement('section');ms.className='cat';ms.id='sec-mock';ms.style.setProperty('--accent','var(--madder)');
+ms.innerHTML=`
+ <div class="sbanner"><div class="sb-txt"><span class="tag">Section A practice</span><h3>Mock Test</h3><p>A timed, mixed objective test drawn at random from every topic, like Section A. Answer all, submit, then read the explanations.</p></div><div class="sb-ill" aria-hidden="true">${ART.exam}</div></div>
+ <div class="card accentbar" id="mockStart"><h4><span class="ei">${ICONS.check}</span>Set up your mock test</h4><p class="lead">About one minute per question, as in the real Section A. Every attempt draws a fresh set.</p>
+  <div class="fctools"><button class="mini msize" type="button" data-n="10">10 questions (10 min)</button><button class="mini msize" type="button" data-n="20">20 questions (20 min)</button><button class="mini msize" type="button" data-n="40">40 questions (40 min)</button></div>
+  <p class="lead" id="mockPool" style="margin-top:10px"></p></div>
+ <div class="card accentbar" id="mockArea" style="display:none"><div class="mbar"><div class="timer" id="mTimer">00:00</div><div class="mprog" id="mProg">0 / 0 answered</div></div><div id="mQs"></div><button class="btn-primary" type="button" id="mSubmit">Submit test</button></div>
+ <div class="card exam" id="mockResult" style="display:none"></div>`;
+content.appendChild(ms);
+function buildPool(){const p=[];DATA.forEach(c=>c.quiz.forEach(q=>p.push({...q,topic:c.short,accent:c.accent})));return p;}
+document.getElementById('mockPool').textContent='Question bank: '+buildPool().length+' questions across all eight topics.';
+
+/* ================= INTERACTIONS ================= */
+let progress={};
+try{const sv=JSON.parse(localStorage.getItem('idt-prep')||'{}');Object.entries(sv).forEach(([a,b])=>progress[a]=new Set(b));}catch(e){}
+function mark(id,k){(progress[id]=progress[id]||new Set()).add(k);updateBar();}
+function updateBar(){let d=0;Object.values(progress).forEach(s=>d+=s.size);const pct=Math.min(100,Math.round(d/TOTAL*100));
+ document.getElementById('bar').style.width=pct+'%';
+ document.getElementById('progtxt').textContent=pct===0?'Your progress shows here as you flip cards, answer quizzes and open notes. It is saved in this browser.':pct<100?pct+'% explored. Keep going, one topic at a time.':'Everything explored. Go in calm and confident.';
+ try{localStorage.setItem('idt-prep',JSON.stringify(Object.fromEntries(Object.entries(progress).map(([a,b])=>[a,[...b]]))));}catch(e){}}
+
+content.addEventListener('click',e=>{
+ const t=e.target;
+ const fa=t.closest('[data-flipall]');if(fa){document.querySelectorAll('#fc-'+fa.dataset.flipall+' .flip').forEach(f=>{f.classList.add('on');mark(f.dataset.id,f.dataset.k);});return;}
+ const rs=t.closest('[data-reset]');if(rs){document.querySelectorAll('#fc-'+rs.dataset.reset+' .flip').forEach(f=>f.classList.remove('on'));return;}
+ const sh=t.closest('[data-shuffle]');if(sh){const row=document.getElementById('fc-'+sh.dataset.shuffle);[...row.children].sort(()=>Math.random()-.5).forEach(n=>row.appendChild(n));return;}
+ const rq=t.closest('[data-resetquiz]');if(rq){resetQuiz(rq.closest('.card'));return;}
+ const sz=t.closest('.msize');if(sz){startMock(+sz.dataset.n);return;}
+ const mo=t.closest('.mopt');if(mo){if(mockState&&!mockState.submitted){const i=+mo.dataset.i;mockState.answers[i]=+mo.dataset.oi;document.querySelectorAll('.mopt[data-i="'+i+'"]').forEach(b=>b.classList.remove('msel'));mo.classList.add('msel');updateMprog();}return;}
+ if(t.id==='mSubmit'){submitMock(false);return;}
+ if(t.id==='mRetake'){document.getElementById('mockStart').style.display='block';document.getElementById('mockArea').style.display='none';document.getElementById('mockResult').style.display='none';window.scrollTo({top:0,behavior:'smooth'});return;}
+ const fl=t.closest('.flip');if(fl){fl.classList.toggle('on');mark(fl.dataset.id,fl.dataset.k);return;}
+ const op=t.closest('.opt');
+ if(op&&!op.classList.contains('mopt')){const q=op.closest('.q');if(!q||q.classList.contains('answered'))return;
+  const a=+q.dataset.a,ch=+op.dataset.oi;q.classList.add('answered');
+  q.querySelectorAll('.opt').forEach(b=>{b.classList.add('lock');if(+b.dataset.oi===a)b.classList.add('correct');});
+  if(ch!==a)op.classList.add('wrong');
+  const fb=q.querySelector('.fb');fb.textContent=(ch===a?'Correct. ':'Not quite. ')+fb.dataset.e;fb.classList.add('show',ch===a?'ok':'no');
+  mark(q.dataset.id,q.dataset.k);scoreCard(q.closest('.card'));}
+});
+content.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){const fl=e.target.closest('.flip');if(fl){e.preventDefault();fl.classList.toggle('on');mark(fl.dataset.id,fl.dataset.k);}}});
+content.addEventListener('toggle',e=>{const d=e.target;if(d.open&&d.dataset&&d.dataset.id)mark(d.dataset.id,d.dataset.k);},true);
+function resetQuiz(card){card.querySelectorAll('.q').forEach(q=>{q.classList.remove('answered');q.querySelectorAll('.opt').forEach(b=>b.classList.remove('correct','wrong','lock'));const fb=q.querySelector('.fb');fb.classList.remove('show','ok','no');fb.textContent='';});const b=card.querySelector('.qscore');b.style.display='none';card.scrollIntoView({behavior:'smooth',block:'start'});}
+function scoreCard(card){const qs=[...card.querySelectorAll('.q')],ans=qs.filter(q=>q.classList.contains('answered'));if(ans.length!==qs.length)return;const r=ans.filter(q=>!q.querySelector('.opt.wrong')).length;const b=card.querySelector('.qscore');b.style.display='block';b.textContent=`You scored ${r} / ${qs.length}. ${r===qs.length?'Perfect. You know this topic.':r>=qs.length*.6?'Solid. Review the ones you missed.':'Good start. Re-read the lesson and try again later.'}`;}
+
+let mockState=null,mockTimer=null;
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function updateMprog(){if(!mockState)return;document.getElementById('mProg').textContent=mockState.answers.filter(a=>a>=0).length+' / '+mockState.total+' answered';}
+function startMock(n){const qs=shuffle(buildPool()).slice(0,n);mockState={qs,answers:new Array(qs.length).fill(-1),submitted:false,total:qs.length};
+ document.getElementById('mockStart').style.display='none';document.getElementById('mockResult').style.display='none';const area=document.getElementById('mockArea');area.style.display='block';
+ document.getElementById('mQs').innerHTML=qs.map((q,i)=>`<div class="mq" data-i="${i}"><div class="stem"><span class="mtopic" style="color:${q.accent}">${q.topic}</span>${i+1}. ${q.s}</div>${q.o.map((o,oi)=>`<button class="opt mopt" type="button" data-i="${i}" data-oi="${oi}">${String.fromCharCode(65+oi)}. ${o}</button>`).join('')}<div class="fb" data-e="${attr(q.e)}"></div></div>`).join('');
+ document.getElementById('mSubmit').disabled=false;updateMprog();startTimer(n*60);area.scrollIntoView({behavior:'smooth',block:'start'});}
+function startTimer(secs){let t=secs;const el=document.getElementById('mTimer');el.classList.remove('low');const f=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');el.textContent=f(t);clearInterval(mockTimer);mockTimer=setInterval(()=>{t--;el.textContent=f(Math.max(0,t));if(t<=30)el.classList.add('low');if(t<=0){clearInterval(mockTimer);submitMock(true);}},1000);}
+function submitMock(auto){if(!mockState||mockState.submitted)return;mockState.submitted=true;clearInterval(mockTimer);let r=0;
+ mockState.qs.forEach((q,i)=>{const el=document.querySelector('.mq[data-i="'+i+'"]'),ch=mockState.answers[i],ok=ch===q.a;if(ok)r++;
+  el.querySelectorAll('.mopt').forEach(b=>{b.classList.add('lock');const oi=+b.dataset.oi;if(oi===q.a)b.classList.add('correct');else if(oi===ch)b.classList.add('wrong');});
+  const fb=el.querySelector('.fb');fb.textContent=(ch<0?'Not answered. ':ok?'Correct. ':'Not quite. ')+fb.dataset.e;fb.classList.add('show',ok?'ok':'no');});
+ document.getElementById('mSubmit').disabled=true;const pct=Math.round(r/mockState.total*100);const res=document.getElementById('mockResult');res.style.display='block';
+ res.innerHTML=`<h4><span class="ei">${ICONS.star}</span>Your result${auto?' (time up)':''}</h4><div class="scorebig">${r} / ${mockState.total} <span>(${pct}%)</span></div><div class="def">${pct>=80?'Excellent. Section A is in good shape.':pct>=60?'Good work. Review the missed ones above, then retake with a fresh set.':'Keep going. Revisit the topics you missed, flip their cards, then try again.'}</div><div class="fctools"><button class="mini" type="button" id="mRetake">Retake with new questions</button></div>`;
+ res.scrollIntoView({behavior:'smooth',block:'start'});}
+
+function show(id){document.querySelectorAll('.cat').forEach(s=>s.classList.remove('show'));const sec=document.getElementById('sec-'+id);if(!sec)return;sec.classList.add('show');
+ [...pills.children].forEach(b=>{const on=b.dataset.id===id;b.classList.toggle('on',on);b.style.background=on?b.dataset.accent:'';});
+ try{history.replaceState(null,'','#'+id);}catch(e){}
+ const y=pills.getBoundingClientRect().top+window.scrollY-6;if(window.scrollY>y)window.scrollTo({top:y,behavior:'smooth'});}
+const start=(location.hash||'').slice(1);show(document.getElementById('sec-'+start)?start:DATA[0].id);updateBar();
+
+const tb=document.getElementById('themeBtn');
+function setTheme(d){document.documentElement.setAttribute('data-theme',d?'dark':'light');tb.textContent=d?'Light mode':'Dark mode';try{localStorage.setItem('idt-theme',d?'dark':'light');}catch(e){}}
+tb.onclick=()=>setTheme(document.documentElement.getAttribute('data-theme')!=='dark');
+try{if(localStorage.getItem('idt-theme')==='dark')setTheme(true);}catch(e){}
+</script>
+</body>
+</html>
